@@ -622,14 +622,14 @@
 
 ### Unix
 
-* [Архитектура операционной системы Unix](http://lib.ru/BACH) - Maurice J. Bach, `trl.:` Крюкова А. В.
-* [Введение в системное администрирование UNIX](http://lib.ru/unixhelp) - Мошков Максим Евгеньевич
-* [Внутреннее устройство Ядра Linux 2.4](http://www.opennet.ru/docs/RUS/lki) - Tigran Aivazian
+* [Архитектура операционной системы Unix](https://lib.ru/BACH) - Maurice J. Bach, `trl.:` Крюкова А. В.
+* [Введение в системное администрирование UNIX](https://lib.ru/unixhelp) - Мошков Максим Евгеньевич
+* [Внутреннее устройство Ядра Linux 2.4](https://www.opennet.ru/docs/RUS/lki) - Tigran Aivazian
 * [Перевод Linux kernel and C library.](http://man-pages-ru.sourceforge.net)
-* [Программирование в Linux с нуля](http://www.opennet.ru/docs/RUS/zlp) - Nikolay N. Ivanov
-* [Руководство программиста для Linux](http://www.opennet.ru/docs/RUS/Lpg) - Sven Goldt, Matt Welsh
-* [Энциклопедия программиста Linux](http://www.opennet.ru/docs/RUS/lpg) - Алексей Паутов
-* [Энциклопедия разработчика модулей ядра Linux](http://www.opennet.ru/docs/RUS/lkmpg) - Ori Pomerantz
-* [Beyond Linux From Scratch (version 2011-12-30)](http://rus-linux.net/nlib.php?name=/MyLDP/BOOKS/BLFS-ru/blfs-ru-index.html) - The BLFS Development Team, `trl.:` Н.Ромоданов, `trl.:` Сергея Каминского, `trl.:` Александра Андреева
-* [Linux From Scratch (version 6.8)](http://rus-linux.net/nlib.php?name=/MyLDP/BOOKS/LFS-BOOK-6.8-ru/lfs-6.8-ru-index.html)
-* [The Linux Kernel Module Programming Guide](http://www.opennet.ru/docs/RUS/lkmpg26) - Peter Jay Salzman, Michael Burian, Ori Pomerantz
+* [Программирование в Linux с нуля](https://www.opennet.ru/docs/RUS/zlp) - Nikolay N. Ivanov
+* [Руководство программиста для Linux](https://www.opennet.ru/docs/RUS/Lpg) - Sven Goldt, Matt Welsh
+* [Энциклопедия программиста Linux](https://www.opennet.ru/docs/RUS/lpg) - Алексей Паутов
+* [Энциклопедия разработчика модулей ядра Linux](https://www.opennet.ru/docs/RUS/lkmpg) - Ori Pomerantz
+* [Beyond Linux From Scratch (version 2011-12-30)](https://rus-linux.net/nlib.php?name=/MyLDP/BOOKS/BLFS-ru/blfs-ru-index.html) - The BLFS Development Team, `trl.:` Н.Ромоданов, `trl.:` Сергея Каминского, `trl.:` Александра Андреева
+* [Linux From Scratch (version 6.8)](https://rus-linux.net/nlib.php?name=/MyLDP/BOOKS/LFS-BOOK-6.8-ru/lfs-6.8-ru-index.html)
+* [The Linux Kernel Module Programming Guide](https://www.opennet.ru/docs/RUS/lkmpg26) - Peter Jay Salzman, Michael Burian, Ori Pomerantz
