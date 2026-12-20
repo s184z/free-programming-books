@@ -108,9 +108,9 @@
 ### Java
 
 * [Darmowy kurs Java](https://javastart.pl/baza-wiedzy/darmowy-kurs-java) - Sławek Ludwiczak
-* [Język Java](http://www.dz5.pl/ti/java/java_skladnia.pdf) - Jacek Rumiński (PDF)
+* [Język Java](https://www.dz5.pl/ti/java/java_skladnia.pdf) - Jacek Rumiński (PDF)
 * [Kurs Java](https://stormit.pl/kurs-java/) - Tomasz Woliński
-* [Kurs programowania Java](http://www.samouczekprogramisty.pl/kurs-programowania-java/) - Marcin Pietraszek
+* [Kurs programowania Java](https://www.samouczekprogramisty.pl/kurs-programowania-java/) - Marcin Pietraszek
 * [Praktyczny kurs Javy](https://kobietydokodu.pl/kurs-javy/) - Jakub Derda
 
 
@@ -119,13 +119,13 @@
 * [JavaScript](https://pl.wikibooks.org/wiki/JavaScript) - Wikibooks
 * [JavaScript Garden](https://web.archive.org/web/20220910115336/https://bonsaiden.github.io/JavaScript-Garden/pl) *( :card_file_box: archived)*
 * [JavaScript. I wszystko jasne](http://shebang.pl/kursy/wszystko-jasne/) - Marijn Haverbeke, Łukasz Piwko
-* [Wstęp - JavaScript](http://www.kurshtml.edu.pl/js/index.html) - Sławomir Kokłowski
+* [Wstęp - JavaScript](https://www.kurshtml.edu.pl/js/index.html) - Sławomir Kokłowski
 
 
 ### LaTeX
 
 * [LaTeX. Książka kucharska](https://ptm.org.pl/sites/default/files/latex-ksiazka-kucharska.pdf) - Marcin Borkowski, Bartłomiej Przybylski (PDF)
-* [Nie za krótkie wprowadzenie do systemu LATEX 2ε](http://www.ctan.org/tex-archive/info/lshort/polish) - Janusz Goldasz, Ryszard Ku­biak, To­masz Przech­lewski
+* [Nie za krótkie wprowadzenie do systemu LATEX 2ε](https://www.ctan.org/tex-archive/info/lshort/polish) - Janusz Goldasz, Ryszard Ku­biak, To­masz Przech­lewski
 * [Wprowadzenie do systemu LATEX](https://www.math.uni.wroc.pl/sites/default/files/wdsl.pdf) - Karol Selwat (PDF)
 
 
@@ -137,7 +137,7 @@
 ### MySQL
 
 * [Bazy Danych MYSQL](https://miroslawzelent.pl/kurs-mysql/)
-* [Kurs MySQL](http://webmade.org/kursy-online/kurs-mysql.php) - Piotr Kuźmiński
+* [Kurs MySQL](https://webmade.org/kursy-online/kurs-mysql.php) - Piotr Kuźmiński
 
 
 ### Perl
@@ -148,7 +148,7 @@
 
 ### PHP
 
-* [Kurs PHP](http://phpkurs.pl) - Leszek Krupiński
+* [Kurs PHP](https://phpkurs.pl) - Leszek Krupiński
 * [PHP](https://pl.wikibooks.org/wiki/PHP) - Wikibooks
 * [PHP: The Right Way](http://pl.phptherightway.com) - Josh Lockhart
 
@@ -193,5 +193,5 @@
 * [Bazy danych](https://mst.mimuw.edu.pl/wyklady/bad/wyklad.pdf) - Zbigniew Jurkiewicz (PDF)
 * [Kurs SQL](https://dbadmin.net.pl/category/sql/) - Łukasz Bartnicki (HTML) *( :construction: in process)*
 * [Kurs SQL](https://www.sqlpedia.pl/kurs-sql) - Jakub Kasprzak
-* [PL/SQL - podstawy (na stronie)](http://andrzejklusiewicz.blogspot.com/2010/11/kurs-oracle-plsql.html)
-* [SQL - podstawy (na stronie)](http://andrzejklusiewicz.blogspot.com/2010/11/kurs-oracle-sql.html)
+* [PL/SQL - podstawy (na stronie)](https://andrzejklusiewicz.blogspot.com/2010/11/kurs-oracle-plsql.html)
+* [SQL - podstawy (na stronie)](https://andrzejklusiewicz.blogspot.com/2010/11/kurs-oracle-sql.html)
