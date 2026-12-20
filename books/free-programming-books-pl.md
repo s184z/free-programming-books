@@ -59,22 +59,22 @@
 
 ### Bash
 
-* [Kurs Bash'a](http://web.archive.org/web/20180129013729/http://dief.republika.pl/kursbasha.tar.gz) (tar.gz) *( :card_file_box: archived)*
+* [Kurs Bash'a](https://web.archive.org/web/20180129013729/http://dief.republika.pl/kursbasha.tar.gz) (tar.gz) *( :card_file_box: archived)*
 * [Programowanie w Bashu czyli jak pisać skrypty w Linuksie](https://www.arturpyszczuk.pl/files/bash/bash.pdf) - Artur Pyszczuk (PDF)
 
 
 ### C
 
-* [Beej's Guide to Network Programming - Używanie gniazd internetowych](http://www.asawicki.info/Mirror/Beej_s%20Guide%20to%20Network%20Programming%20PL/bgnet.pdf) - Brian "Beej Jorgensen" Hall, Przełożył Bartosz Zapałowski (PDF)
+* [Beej's Guide to Network Programming - Używanie gniazd internetowych](https://www.asawicki.info/Mirror/Beej_s%20Guide%20to%20Network%20Programming%20PL/bgnet.pdf) - Brian "Beej Jorgensen" Hall, Przełożył Bartosz Zapałowski (PDF)
 * [Kurs języka C](https://web.archive.org/web/20220910113443/https://kurs-c.manifo.com/konfiguracja-srodowiska-298-547) - Mateusz Piaszczak *( :card_file_box: archived)*
 * [Programowanie w C](https://upload.wikimedia.org/wikibooks/pl/6/6a/C.pdf) - Wikibooks (PDF)
-* [Programowanie w języku C](http://www.arturpyszczuk.pl/files/c/pwc.pdf) (PDF)
-* [Wgłąb języka C](http://helion.pl/online/wglab/wglab.zip) (ZIP)
+* [Programowanie w języku C](https://www.arturpyszczuk.pl/files/c/pwc.pdf) (PDF)
+* [Wgłąb języka C](https://helion.pl/online/wglab/wglab.zip) (ZIP)
 
 
 ### <a id="csharp"></a>C\#
 
-* [Kurs C#](http://zajacmarek.com/kurs-c-sharp/) - Marek Zając
+* [Kurs C#](https://zajacmarek.com/kurs-c-sharp/) - Marek Zając
 * [Kurs podstawy C#](https://cezarywalenciuk.pl/blog/programing/kurs/kurs-podstaw-c-sharp) - Cezary Walenciuk
 * [Programowanie w języku C#](https://4programmers.net/C_sharp)
 * [Wstęp do programowania w C#](https://web.archive.org/web/20240714101101/http://c-sharp.ue.katowice.pl/ksiazka/c_sharp_wer2_0.pdf) - Anna Kempa, Tomasz Staś (PDF) *( :card_file_box: archived)*
@@ -83,8 +83,8 @@
 ### <a id="cpp"></a>C++
 
 * [C++](https://pl.wikibooks.org/wiki/C++) - Wikibooks
-* [Język C++ – podstawy programowania](http://www.dz5.pl/ti/cpp/zz_dodatki/kurs_cpp_szczegolowy2.pdf) - Paweł Mikołajczak (PDF)
-* [Kurs C++](http://cpp0x.pl/kursy/Kurs-C++/1) - Piotr Szawdyński
+* [Język C++ – podstawy programowania](https://www.dz5.pl/ti/cpp/zz_dodatki/kurs_cpp_szczegolowy2.pdf) - Paweł Mikołajczak (PDF)
+* [Kurs C++](https://cpp0x.pl/kursy/Kurs-C++/1) - Piotr Szawdyński
 * [Kurs podstaw Arduino](https://forbot.pl/blog/kurs-arduino-podstawy-programowania-spis-tresci-kursu-id5290) - forbot.pl
 * [Megatutorial "Od zera do gier kodera"](https://web.archive.org/web/20230504051926/http://xion.org.pl/productions/texts/coding/megatutorial) - Karol Kuczmarski *( :card_file_box: archived)*
 * [Programowanie obiektowe i C++](https://mst.mimuw.edu.pl/wyklady/poc/wyklad.pdf) - Janusz Jabłonowski (PDF)
@@ -97,10 +97,10 @@
 
 ### HTML and CSS
 
-* [HTML dla zielonych](http://www.kurshtml.edu.pl/html/zielony.html) - Sławomir Kokłowski
-* [Kaskadowe Arkusze Stylów](http://www.kurshtml.edu.pl/css/index.html) - Sławomir Kokłowski
+* [HTML dla zielonych](https://www.kurshtml.edu.pl/html/zielony.html) - Sławomir Kokłowski
+* [Kaskadowe Arkusze Stylów](https://www.kurshtml.edu.pl/css/index.html) - Sławomir Kokłowski
 * [Kurs CSS](https://webref.pl/arena/css/css_index.html) - Arkadiusz Michalski
-* [KURS HTML](http://www.kurshtml.edu.pl) - Sławomir Kokłowski
+* [KURS HTML](https://www.kurshtml.edu.pl) - Sławomir Kokłowski
 * [Mam stronę i co dalej](https://mzdrowy.github.io/books/Mam%20stron%C4%99%20i%20co%20dalej.pdf) - mzdrowy (PDF)
 * [Moja pierwsza strona internetowa w HTML5 i CSS3](https://ferrante.pl/books/html/) - Damian Wielgosik
 
