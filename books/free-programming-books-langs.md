@@ -1249,12 +1249,12 @@ Books on general-purpose programming that don't focus on a specific language are
 
 #### Backbone.js
 
-* [A pragmatic guide to Backbone.js apps](http://pragmatic-backbone.com)
+* [A pragmatic guide to Backbone.js apps](https://pragmatic-backbone.com)
 * [Backbonejs Tutorials](https://web.archive.org/web/20260513072624/https://cdnjs.com/libraries/backbone.js/tutorials/) *( :card_file_box: archived)*
 * [Building Single Page Web Apps with Backbone.js](https://web.archive.org/web/20160331234857/https://singlepagebook.supportbee.com/) *( :card_file_box: archived)*
 * [Developing Backbone.js Applications](http://addyosmani.github.io/backbone-fundamentals/)
 * [Getting Started with Backbone.js](http://net.tutsplus.com/tutorials/javascript-ajax/getting-started-with-backbone-js/)
-* [How to share Backbone.js models with node.js](http://amirmalik.net/2010/11/27/how-to-share-backbonejs-models-with-nodejs)
+* [How to share Backbone.js models with node.js](https://amirmalik.net/2010/11/27/how-to-share-backbonejs-models-with-nodejs)
 
 
 #### Booty5.js
@@ -1283,7 +1283,7 @@ Books on general-purpose programming that don't focus on a specific language are
 
 * [An Introduction to Elm](https://guide.elm-lang.org) (HTML)
 * [Beginning Elm](https://elmprogramming.com) - Pawan Poudel (HTML)
-* [Building a Live-Validating Signup Form in Elm](http://tech.noredink.com/post/129641182738/building-a-live-validated-signup-form-in-elm)
+* [Building a Live-Validating Signup Form in Elm](https://tech.noredink.com/post/129641182738/building-a-live-validated-signup-form-in-elm)
 * [Elm Accelerated](https://accelerated.amimetic.co.uk) - James Porter
 * [Elm Programming Language](https://en.wikibooks.org/wiki/Elm_programming_language) (HTML)
 * [Elm Tutorial](https://legacy.gitbook.com/book/sporto/elm-tutorial/details)
@@ -1323,7 +1323,7 @@ Books on general-purpose programming that don't focus on a specific language are
 
 #### jQuery
 
-* [JavaScript Fundamentals, Plus a Dash Of JQuery - for dinner ladies](http://nicholasjohnson.com/javascript-book/)
+* [JavaScript Fundamentals, Plus a Dash Of JQuery - for dinner ladies](https://nicholasjohnson.com/javascript-book/)
 * [jQuery Notes for Professionals](https://goalkicker.com/jQueryBook/) - Compiled from StackOverflow Documentation (PDF)
 * [jQuery Novice to Ninja](http://mediatheque.cite-musique.fr/MediaComposite/Debug/Dossier-Orchestre/ressources/jQuery.Novice.to.Ninja.2nd.Edition.pdf) (PDF)
 * [jQuery Succinctly, Syncfusion](https://www.syncfusion.com/resources/techportal/ebooks/jquery) (PDF, Kindle) (email address *requested*, not required)
@@ -1346,23 +1346,23 @@ Books on general-purpose programming that don't focus on a specific language are
 
 #### Node.js
 
-* [An Introduction to libuv](https://nikhilm.github.io/uvbook/) - Nikhil Marathe ([PDF](http://nikhilm.github.io/uvbook/An%20Introduction%20to%20libuv.pdf) - [ePub](http://nikhilm.github.io/uvbook/An%20Introduction%20to%20libuv.epub))
+* [An Introduction to libuv](https://nikhilm.github.io/uvbook/) - Nikhil Marathe ([PDF](https://nikhilm.github.io/uvbook/An%20Introduction%20to%20libuv.pdf) - [ePub](https://nikhilm.github.io/uvbook/An%20Introduction%20to%20libuv.epub))
 * [Essential Node.js](https://www.programming-books.io/essential/nodejs/) - Krzysztof Kowalczyk, StackOverflow Contributors
 * [From Containers to Kubernetes with Node.js](https://www.digitalocean.com/community/books/from-containers-to-kubernetes-with-node-js-ebook) - Kathleen Juell (PDF, EPUB)
 * [Full Stack JavaScript: Learn Backbone.js, Node.js and MongoDB](https://github.com/azat-co/fullstack-javascript) - Azat Mardan
 * [How To Code in Node.js - eBook](https://www.digitalocean.com/community/books/how-to-code-in-node-js-ebook) - David Landup, Marcus Sanatan @ Stack Abuse, Digital Ocean (PDF, EPUB)
 * [Introduction to Node.js](https://nodejs.dev/en/learn/) (HTML)
 * [Mastering Node](https://github.com/visionmedia/masteringnode) - visionmedia ([PDF](https://github.com/visionmedia/masteringnode/blob/master/book.pdf))
-* [Mixu's Node Book](http://book.mixu.net/node/)
+* [Mixu's Node Book](https://book.mixu.net/node/)
 * [Node Documentation](https://nodejs.org/en/docs/) (PDF)
 * [Node: Up and Running](https://www.oreilly.com/library/view/node-up-and/9781449332235/) - Tom Hughes-Croucher
 * [Node.js Best Practices](https://github.com/goldbergyoni/nodebestpractices) - Yoni Goldberg, et al.
-* [Node.js Notes for Professionals](http://goalkicker.com/NodeJSBook) - Compiled from StackOverflow Documentation (PDF)
+* [Node.js Notes for Professionals](https://goalkicker.com/NodeJSBook) - Compiled from StackOverflow Documentation (PDF)
 * [Node.js Succinctly, Syncfusion](https://www.syncfusion.com/resources/techportal/ebooks/nodejs) (PDF, Kindle) (email address *requested*, not required)
 * [Practical Node.js: Building Real-World Scalable Web Apps](https://github.com/azat-co/practicalnode) - Azat Mardan
 * [Serverless framework getting started](https://www.serverless.com/framework/docs/getting-started)
 * [Shell scripting with Node.js](https://exploringjs.com/nodejs-shell-scripting/index.html) - Axel Rauschmayer (HTML)
-* [The Node Beginner Book](http://nodebeginner.org)
+* [The Node Beginner Book](https://nodebeginner.org)
 * [The Node.js Handbook](https://flaviocopes.com/page/node-handbook/) - Flavio Copes (PDF, EPUB, Kindle) *(email address requested)*
 
 
@@ -1373,7 +1373,7 @@ Books on general-purpose programming that don't focus on a specific language are
 
 #### Om
 
-* [Om Tutorial](http://awkay.github.io/om-tutorial/)
+* [Om Tutorial](https://awkay.github.io/om-tutorial/)
 
 
 #### React
