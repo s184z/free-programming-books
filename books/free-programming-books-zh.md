@@ -239,12 +239,12 @@
 
 ### 在线教育
 
-* [51CTO学院](http://edu.51cto.com)
+* [51CTO学院](https://edu.51cto.com)
 * [黑马程序员](http://yun.itheima.com)
-* [汇智网](http://www.hubwiz.com)
+* [汇智网](https://www.hubwiz.com)
 * [极客学院](http://www.jikexueyuan.com)
-* [计蒜客](http://www.jisuanke.com)
-* [慕课网](http://www.imooc.com/course/list)
+* [计蒜客](https://www.jisuanke.com)
+* [慕课网](https://www.imooc.com/course/list)
 * [Codecademy](https://www.codecademy.com/?locale_code=zh)
 * [CodeSchool](https://www.codeschool.com)
 * [Coursera](https://www.coursera.org/courses?orderby=upcoming&lngs=zh)
@@ -257,7 +257,7 @@
 
 ### 正则表达式
 
-* [正则表达式-菜鸟教程](http://www.runoob.com/regexp/regexp-tutorial.html)
+* [正则表达式-菜鸟教程](https://www.runoob.com/regexp/regexp-tutorial.html)
 * [正则表达式30分钟入门教程](https://web.archive.org/web/20161119141236/http://deerchao.net:80/tutorials/regex/regex.htm)
 
 
@@ -270,15 +270,15 @@
 
 * [大家來學 VIM](http://www.study-area.org/tips/vim/index.html) - Edward Lee
 * [所需即所获：像 IDE 一样使用 vim](https://github.com/yangyangwithgnu/use_vim_as_ide) - yangyangwithgnu
-* [exvim--vim 改良成IDE项目](http://exvim.github.io/docs-zh/intro/)
+* [exvim--vim 改良成IDE项目](https://exvim.github.io/docs-zh/intro/)
 * [IntelliJ IDEA 简体中文专题教程](https://github.com/judasn/IntelliJ-IDEA-Tutorial) - Judas.n
 * [Vim中文文档](https://github.com/vimcn/vimcdoc) - Vim 中文计划, Yian Willis
 
 
 ### Web
 
-* [浏览器开发工具的秘密](http://jinlong.github.io/2013/08/29/devtoolsecrets/)
-* [前端代码规范 及 最佳实践](http://coderlmn.github.io/code-standards/)
+* [浏览器开发工具的秘密](https://jinlong.github.io/2013/08/29/devtoolsecrets/)
+* [前端代码规范 及 最佳实践](https://coderlmn.github.io/code-standards/)
 * [前端开发体系建设日记](https://github.com/fouber/blog/issues/2)
 * [前端资源分享（二）](https://github.com/hacke2/hacke2.github.io/issues/3)
 * [前端资源分享（一）](https://github.com/hacke2/hacke2.github.io/issues/1)
@@ -286,10 +286,10 @@
 * [移动Web前端知识库](https://github.com/AlloyTeam/Mars)
 * [正则表达式30分钟入门教程](http://deerchao.net/tutorials/regex/regex.htm)
 * [Chrome 开发者工具中文手册](https://github.com/CN-Chrome-DevTools/CN-Chrome-DevTools)
-* [Chrome扩展及应用开发](http://www.ituring.com.cn/minibook/950)
-* [Chrome扩展开发文档](http://open.chrome.360.cn/extension_dev/overview.html)
+* [Chrome扩展及应用开发](https://www.ituring.com.cn/minibook/950)
+* [Chrome扩展开发文档](https://open.chrome.360.cn/extension_dev/overview.html)
 * [Growth: 全栈增长工程师指南](https://github.com/phodal/growth-ebook)
-* [Grunt中文文档](http://www.gruntjs.net)
+* [Grunt中文文档](https://www.gruntjs.net)
 * [Gulp 入门指南](https://github.com/nimojs/gulp-book)
 * [gulp中文文档](http://www.gulpjs.com.cn/docs/)
 * [HTTP 接口设计指北](https://github.com/bolasblack/http-api-guide)
