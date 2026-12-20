@@ -2163,11 +2163,11 @@ Books on general-purpose programming that don't focus on a specific language are
 * [Django Storages](https://django-storages.readthedocs.io/en/latest/) (HTML)
 * [Django Tinymce](https://django-tinymce.readthedocs.io/en/latest/) (HTML)
 * [Django Web Framework (Python)](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django) - MDN contributors
-* [Djen of Django](http://agiliq.com/books/djenofdjango/)
+* [Djen of Django](https://agiliq.com/books/djenofdjango/)
 * [Effective Django](https://web.archive.org/web/20181130092020/http://www.effectivedjango.com/) (1.5) *( :card_file_box: archived)*
-* [How to Tango With Django](http://www.tangowithdjango.com/book17/) (1.7)
+* [How to Tango With Django](https://www.tangowithdjango.com/book17/) (1.7)
 * [Social Auth App](https://python-social-auth.readthedocs.io/en/latest/) (HTML)
-* [Test-Driven Development With Python And Django](http://www.obeythetestinggoat.com/pages/book.html) (1.11)
+* [Test-Driven Development With Python And Django](https://www.obeythetestinggoat.com/pages/book.html) (1.11)
 
 
 #### FastAPI
@@ -2183,7 +2183,7 @@ Books on general-purpose programming that don't focus on a specific language are
 * [Explore Flask](https://explore-flask.readthedocs.io) - Robert Picard
 * [Flask Documentation](https://flask.palletsprojects.com) - Pallets
 * [Python Flask Tutorial](https://www.tutorialspoint.com/flask/) - Tutorials Point (HTML, PDF)
-* [The Flask Mega-Tutorial](http://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world) - Miguel Grinberg (0.9)
+* [The Flask Mega-Tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world) - Miguel Grinberg (0.9)
 
 
 #### Kivy
@@ -2207,13 +2207,13 @@ Books on general-purpose programming that don't focus on a specific language are
 
 #### PyOpenCl
 
-* [Programming GPUs with Python: PyOpenCL and PyCUDA](http://homepages.math.uic.edu/~jan/mcs572f16/mcs572notes/lec29.html) - Jan Verschelde, University of Illinois Chicago (HTML)
+* [Programming GPUs with Python: PyOpenCL and PyCUDA](https://homepages.math.uic.edu/~jan/mcs572f16/mcs572notes/lec29.html) - Jan Verschelde, University of Illinois Chicago (HTML)
 * [PyOpenCl Documentation](https://documen.tician.de/pyopencl/) - Andreas Kloeckner (HTML)
 
 
 #### Pyramid
 
-* [Quick Tutorial for Pyramid](http://docs.pylonsproject.org/projects/pyramid/en/latest/quick_tutorial/index.html#quick-tutorial)
+* [Quick Tutorial for Pyramid](https://docs.pylonsproject.org/projects/pyramid/en/latest/quick_tutorial/index.html#quick-tutorial)
 
 
 #### Tornado
@@ -2228,7 +2228,7 @@ Books on general-purpose programming that don't focus on a specific language are
 
 ### QML
 
-* [Qt5 Cadaques](http://qmlbook.github.io) - Juergen Bocklage-Ryannel, Johan Thelin (HTML, PDF, ePub) *( :construction: in process)*
+* [Qt5 Cadaques](https://qmlbook.github.io) - Juergen Bocklage-Ryannel, Johan Thelin (HTML, PDF, ePub) *( :construction: in process)*
 * [Qt6 Book](https://www.qt.io/product/qt6/qml-book/preface-preface) - Johan Thelin, Jürgen Bocklage-Ryannel, Cyril Lorquet (HTML, PDF) *( :construction: in process)*
 
 
