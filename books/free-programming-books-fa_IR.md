@@ -29,7 +29,7 @@
 
 ### شبکه
 
-* [علم شبکه](http://networksciencebook.com) - آلبرت لازلو باراباسی
+* [علم شبکه](https://networksciencebook.com) - آلبرت لازلو باراباسی
 
 
 ### مهندسی نرم‌افزار
@@ -57,14 +57,14 @@
 
 ### JavaScript
 
-* [جاوااسکریپت شیوا](http://eloquentjs.ir) - مارین هاوربک, مهران عفتی&rlm; (HTML)
+* [جاوااسکریپت شیوا](https://eloquentjs.ir) - مارین هاوربک, مهران عفتی&rlm; (HTML)
 * [ریکت جی اس](https://github.com/reactjs/fa.reactjs.org)
 * [یادگیری اصولی جاوااسکریپت](https://github.com/Mariotek/BetterUnderstandingOfJavascript)
 
 
 ### LaTeX
 
-* [مقدمه‌ای نه چندان کوتاه بر LaTeX&rlm;](http://www.ctan.org/tex-archive/info/lshort/persian)
+* [مقدمه‌ای نه چندان کوتاه بر LaTeX&rlm;](https://www.ctan.org/tex-archive/info/lshort/persian)
 
 
 ### Linux
@@ -98,9 +98,9 @@
 
 ### R
 
-* [تحلیل شبکه‌های اجتماعی در R&rlm;](http://cran.r-project.org/doc/contrib/Raeesi-SNA_in_R_in_Farsi.pdf) (PDF)
-* [راهنمای زبان R&rlm;](http://cran.r-project.org/doc/contrib/Mousavi-R-lang_in_Farsi.pdf) (PDF)
-* [مباحث ویژه در R&rlm;](http://cran.r-project.org/doc/contrib/Mousavi-R_topics_in_Farsi.pdf) (PDF)
+* [تحلیل شبکه‌های اجتماعی در R&rlm;](https://cran.r-project.org/doc/contrib/Raeesi-SNA_in_R_in_Farsi.pdf) (PDF)
+* [راهنمای زبان R&rlm;](https://cran.r-project.org/doc/contrib/Mousavi-R-lang_in_Farsi.pdf) (PDF)
+* [مباحث ویژه در R&rlm;](https://cran.r-project.org/doc/contrib/Mousavi-R_topics_in_Farsi.pdf) (PDF)
 
 
 </div>
