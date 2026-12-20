@@ -98,12 +98,12 @@
 * [Github帮助文档](https://github.com/waylau/github-help) - Way Lau
 * [GitHub秘籍](https://snowdream86.gitbooks.io/github-cheat-sheet/content/zh/) - snowdream86
 * [Got GitHub](https://github.com/gotgit/gotgithub) - Jiang Xin, The GotGit community
-* [GotGitHub](http://www.worldhello.net/gotgithub/index.html) - Jiang Xin, The GotGit community
+* [GotGitHub](https://www.worldhello.net/gotgithub/index.html) - Jiang Xin, The GotGit community
 * [HgInit (中文版)](https://zh-hginit.readthedocs.io/en/latest/) - The HgInit team, `trl.:` Brant Young
 * [Mercurial 使用教程](https://www.mercurial-scm.org/wiki/ChineseTutorial) - The Mercurial team
 * [Pro Git](https://git-scm.com/book/zh/) - Scott Chacon, Ben Straub, `trl.:` Alan Wang, `trl.:` 啊咪咪小熊, et al. (HTML, PDF, EPUB)
 * [Pro Git 第二版 中文版](https://bingohuang.gitbooks.io/progit2/content) - Bingo Huang
-* [Subversion 版本控制](http://svnbook.red-bean.com/nightly/zh/index.html) - Ben Collins-Sussman, Brian W. Fitzpatrick, C. Michael Pilato
+* [Subversion 版本控制](https://svnbook.red-bean.com/nightly/zh/index.html) - Ben Collins-Sussman, Brian W. Fitzpatrick, C. Michael Pilato
 
 
 ### 编程艺术
@@ -120,7 +120,7 @@
 
 ### 操作系统
 
-* [开源世界旅行手册](http://i.linuxtoy.org/docs/guide/index.html)
+* [开源世界旅行手册](https://i.linuxtoy.org/docs/guide/index.html)
 * [理解Linux进程](https://github.com/tobegit3hub/understand_linux_process)
 * [命令行的艺术](https://github.com/jlevy/the-art-of-command-line/blob/master/README-zh.md)
 * [鸟哥的 Linux 私房菜 服务器架设篇](http://cn.linux.vbird.org/linux_server/)
@@ -137,16 +137,16 @@
 * [Linux Guide for Complete Beginners](https://happypeter.github.io/LGCB/book/)
 * [Linux工具快速教程](https://github.com/me115/linuxtools_rst)
 * [Mac 开发配置手册](https://aaaaaashu.gitbooks.io/mac-dev-setup/content/)
-* [Operating Systems: Three Easy Pieces](http://pages.cs.wisc.edu/~remzi/OSTEP/)
+* [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/)
 * [The Linux Command Line](https://billie66.github.io/TLCL/index.html)
-* [Ubuntu 参考手册](http://wiki.ubuntu.org.cn/UbuntuManual)
+* [Ubuntu 参考手册](https://wiki.ubuntu.org.cn/UbuntuManual)
 * [uCore Lab: Operating System Course in Tsinghua University](https://www.gitbook.com/book/objectkuan/ucore-docs/details)
 * [UNIX TOOLBOX](https://web.archive.org/web/20210812021003/cb.vu/unixtoolbox_zh_CN.xhtml) *( :card_file_box: archived)*
 
 
 ### 程序员杂谈
 
-* [程序员的自我修养](http://www.kancloud.cn/kancloud/a-programmer-prepares)
+* [程序员的自我修养](https://www.kancloud.cn/kancloud/a-programmer-prepares)
 
 
 ### 大数据
@@ -165,7 +165,7 @@
 
 * [ElasticSearch 权威指南](https://www.gitbook.com/book/fuxiaopang/learnelasticsearch/details)
 * [Elasticsearch 权威指南（中文版）](https://web.archive.org/web/20200415002735/https://es.xiaoleilu.com/) *( :card_file_box: archived)*
-* [ELKstack 中文指南](http://kibana.logstash.es)
+* [ELKstack 中文指南](https://kibana.logstash.es)
 * [Logstash 最佳实践](https://github.com/chenryn/logstash-best-practice-cn)
 * [Mastering Elasticsearch(中文版)](http://udn.yyuap.com/doc/mastering-elasticsearch/)
 * [Puppet 2.7 Cookbook 中文版](https://www.gitbook.com/book/wizardforcel/puppet-27-cookbook/details)
@@ -227,7 +227,7 @@
 ### 项目相关
 
 * [编码规范](https://github.com/ecomfe/spec)
-* [开源软件架构](http://www.ituring.com.cn/book/1143)
+* [开源软件架构](https://www.ituring.com.cn/book/1143)
 * [让开发自动化系列专栏](https://wizardforcel.gitbooks.io/ibm-j-ap)
 * [追求代码质量](https://wizardforcel.gitbooks.io/ibm-j-cq)
 * [GNU make 指南](http://docs.huihoo.com/gnu/linux/gmake.html)
