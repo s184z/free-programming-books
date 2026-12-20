@@ -11,7 +11,7 @@
 
 ### Веб-разработка
 
-* [Учитесь веб-разработке бесплатно!](http://codenamecrud.ru)
+* [Учитесь веб-разработке бесплатно!](https://codenamecrud.ru)
 * [Open source воркшопы](https://nodeschool.io/ru)
 
 
