@@ -285,32 +285,32 @@
 
 #### Hibernate
 
-* [Руководство по Hibernate](http://proselyte.net/tutorials/hibernate-tutorial) - Евгений Сулейманов
+* [Руководство по Hibernate](https://proselyte.net/tutorials/hibernate-tutorial) - Евгений Сулейманов
 * [Hibernate](https://easyjava.ru/data/hibernate/)
 
 
 #### JDBC
 
-* [Руководство по JDBC](http://proselyte.net/tutorials/jdbc) - Евгений Сулейманов
+* [Руководство по JDBC](https://proselyte.net/tutorials/jdbc) - Евгений Сулейманов
 * [JDBC и Spring JDBC](https://easyjava.ru/data/jdbc/)
 
 
 #### JUnit
 
-* [Руководство по JUnit](http://proselyte.net/tutorials/junit) - Евгений Сулейманов
+* [Руководство по JUnit](https://proselyte.net/tutorials/junit) - Евгений Сулейманов
 * [JUnit 4](https://easyjava.ru/testirovanie/junit-2/)
 
 
 #### Maven
 
-* [Руководство по Maven](http://proselyte.net/tutorials/maven) - Евгений Сулейманов
+* [Руководство по Maven](https://proselyte.net/tutorials/maven) - Евгений Сулейманов
 * [Apache Maven](https://easyjava.ru/ekosistema/sredstva-sborki/apache-maven/)
 * [Maven Tutorial](https://coderlessons.com/tutorials/java-tekhnologii/uchitsia-maven/maven-nastroika-sredy) - CoderLessons.com
 
 
 #### Spring
 
-* [Руководство по Spring](http://proselyte.net/tutorials/spring-tutorial-full-version) - Евгений Сулейманов
+* [Руководство по Spring](https://proselyte.net/tutorials/spring-tutorial-full-version) - Евгений Сулейманов
 * [Spring Framework](https://easyjava.ru/spring/)
 * [Spring MVC Tutorial](https://coderlessons.com/tutorials/java-tekhnologii/uchis-spring-mvc/spring-mvc-tutorial) - CoderLessons.com
 
@@ -325,9 +325,9 @@
 * [Вы не знаете JS (серия книг)](https://github.com/azat-io/you-dont-know-js-ru) - Кайл Симпсон
 * [Выразительный JavaScript](https://github.com/karmazzin/eloquentjavascript_ru) - Marijn Haverbeke
 * [Онлайн-книга по WebGL](https://metanit.com/web/webgl) - Евгений Попов
-* [Паттерны для масштабируемых JavaScript-приложений](http://largescalejs.ru) - Эдди Османи
+* [Паттерны для масштабируемых JavaScript-приложений](https://largescalejs.ru) - Эдди Османи
 * [Руководство по JavaScript](https://metanit.com/web/javascript) - Евгений Попов
-* [Современный учебник JavaScript](http://learn.javascript.ru) - Илья Кантор
+* [Современный учебник JavaScript](https://learn.javascript.ru) - Илья Кантор
 * [Учебник по Javascript](https://coderlessons.com/tutorials/veb-razrabotka/uchit-javascript/uchebnik-po-javascript) - CoderLessons.com
 * [JavaScript и jQuery](https://html5book.ru/javascript-jquery) - Елена Назарова
 
@@ -344,7 +344,7 @@
 
 * [Онлайн-книга "Изучаем jQuery"](https://metanit.com/web/jquery) - Евгений Попов
 * [Русская документация по API jQuery](https://jquery-docs.ru)
-* [jQuery для начинающих](http://anton.shevchuk.name/jquery-book) - Антон Шевчук
+* [jQuery для начинающих](https://anton.shevchuk.name/jquery-book) - Антон Шевчук
 * [JQuery Tutorial](https://coderlessons.com/tutorials/veb-razrabotka/jquery/jquery-tutorial) - CoderLessons.com
 
 
@@ -377,7 +377,7 @@
 
 ### Kotlin
 
-* [Руководство по языку Kotlin](http://kotlinlang.ru)
+* [Руководство по языку Kotlin](https://kotlinlang.ru)
 * [Руководство по языку Kotlin](https://metanit.com/java/kotlin) - Евгений Попов
 * [Учебник по Котлину](https://coderlessons.com/tutorials/mobilnaia-razrabotka/uchebnik-kotlin/1-uchebnik-po-kotlinu) - CoderLessons.com
 
