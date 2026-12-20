@@ -1019,7 +1019,7 @@ Books on general-purpose programming that don't focus on a specific language are
 
 ### Icon
 
-* [The Implementation of the Icon Programming Language](http://www.cs.arizona.edu/icon/ibsale.htm)
+* [The Implementation of the Icon Programming Language](https://www.cs.arizona.edu/icon/ibsale.htm)
 
 
 ### iOS
@@ -1029,7 +1029,7 @@ Books on general-purpose programming that don't focus on a specific language are
 * [Essential iOS](https://www.programming-books.io/essential/ios/) - Krzysztof Kowalczyk, StackOverflow Contributors
 * [iOS Developer Notes for Professionals](https://goalkicker.com/iOSBook/) - Compiled from StackOverflow Documentation (PDF)
 * [iOS Succinctly, Syncfusion](https://www.syncfusion.com/resources/techportal/ebooks/ios) (PDF, Kindle) (email address *requested*, not required)
-* [NSHipster](http://nshipster.com/#archive) (Resource)
+* [NSHipster](https://nshipster.com/#archive) (Resource)
 * [Start Developing iOS Apps (Swift)](https://developer.apple.com/library/prerelease/ios/referencelibrary/GettingStarted/DevelopiOSAppsSwift/index.html) (HTML)
 * [Start Developing iOS Apps Today (Objective-C) - Last updated 22.10.2013](http://everythingcomputerscience.com/books/RoadMapiOS.pdf) (PDF)
 * [Xcode Tutorial for Beginners](https://codewithchris.com/xcode-tutorial) - Chris Ching
@@ -1043,8 +1043,8 @@ Books on general-purpose programming that don't focus on a specific language are
 
 ### Isabelle/HOL
 
-* [Concrete Semantics - A Proof Assistant Approach](http://www21.in.tum.de/~nipkow/Concrete-Semantics/) - Tobias Nipkow, Gerwin Klein (PDF)
-* [Isabelle/HOL - A Proof Assistant for Higher-Order Logic](http://isabelle.in.tum.de/doc/tutorial.pdf) - Tobias Nipkow, Lawrence C. Paulson, Markus Wenzel (PDF)
+* [Concrete Semantics - A Proof Assistant Approach](https://www21.in.tum.de/~nipkow/Concrete-Semantics/) - Tobias Nipkow, Gerwin Klein (PDF)
+* [Isabelle/HOL - A Proof Assistant for Higher-Order Logic](https://isabelle.in.tum.de/doc/tutorial.pdf) - Tobias Nipkow, Lawrence C. Paulson, Markus Wenzel (PDF)
 
 
 ### J
