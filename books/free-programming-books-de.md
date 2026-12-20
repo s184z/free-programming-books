@@ -228,7 +228,7 @@
 * [Praxiswissen Ruby](https://web.archive.org/web/20160328183933/https://oreilly.de/german/freebooks/rubybasger/pdf_rubybasger.pdf) - Sascha Kersken (PDF) *( :card_file_box: archived)*
 * [Praxiswissen Ruby On Rails](https://web.archive.org/web/20251128144655/http://examples.oreilly.de/openbooks/pdf_rubyonrailsbasger.pdf) - Denny Carl (PDF) *( :card_file_box: archived)*
 * [Rails Kochbuch](https://web.archive.org/web/20251128144707/http://examples.oreilly.de/openbooks/pdf_railsckbkger.pdf) - Rob Orsini (PDF) *( :card_file_box: archived)*
-* [Ruby on Rails 2](http://openbook.rheinwerk-verlag.de/ruby_on_rails/) - Hussein Morsy, Tanja Otto (Online)
+* [Ruby on Rails 2](https://openbook.rheinwerk-verlag.de/ruby_on_rails/) - Hussein Morsy, Tanja Otto (Online)
 * [Ruby on Rails 3.2 für Ein-, Um- und Quereinsteiger](http://ruby-auf-schienen.de/3.2/) (Online)
 
 
@@ -249,7 +249,7 @@
 
 ### Scratch
 
-* [Kreative Informatik mit Scratch](http://eis.ph-noe.ac.at/kreativeinformatik)
+* [Kreative Informatik mit Scratch](https://eis.ph-noe.ac.at/kreativeinformatik)
 
 
 ### Shell
@@ -265,17 +265,17 @@
 ### Unabhängig von der Programmiersprache
 
 * [Clean Code Developer: Eine Initiative für mehr Professionalität in der Softwareentwicklung](http://clean-code-developer.de) (Online)
-* [IT-Handbuch für Fachinformatiker](http://openbook.rheinwerk-verlag.de/it_handbuch) - Sascha Kersken (Online)
+* [IT-Handbuch für Fachinformatiker](https://openbook.rheinwerk-verlag.de/it_handbuch) - Sascha Kersken (Online)
 * [KI – vom Token zur Erkenntnis](https://github.com/ai-and-human/AI-From-Token-to-Insight/blob/main/KI-vom-Token-zur-Erkenntnis-DE.pdf) - Markus Vollmann (PDF) (CC BY-NC-SA)
-* [Objektorientierte Programmierung](http://openbook.rheinwerk-verlag.de/oop) - Bernhard Lahres, Gregor Rayman (Online)
+* [Objektorientierte Programmierung](https://openbook.rheinwerk-verlag.de/oop) - Bernhard Lahres, Gregor Rayman (Online)
 * [Scrum und XP im harten Projektalltag](https://res.infoq.com/news/2007/06/scrum-xp-book/en/resources/ScrumAndXpFromTheTrenchesonline_German.pdf) - Henrik Kniberg (PDF)
 
 
 ### Unix
 
-* [Linux-UNIX-Programmierung](http://openbook.rheinwerk-verlag.de/linux_unix_programmierung) - Jürgen Wolf (Online)
-* [Shell-Programmierung](http://openbook.rheinwerk-verlag.de/shell_programmierung) - Jürgen Wolf (Online)
-* [Wie werde ich Unix Guru?](http://openbook.rheinwerk-verlag.de/unix_guru) - Arnold Willemer (Online)
+* [Linux-UNIX-Programmierung](https://openbook.rheinwerk-verlag.de/linux_unix_programmierung) - Jürgen Wolf (Online)
+* [Shell-Programmierung](https://openbook.rheinwerk-verlag.de/shell_programmierung) - Jürgen Wolf (Online)
+* [Wie werde ich Unix Guru?](https://openbook.rheinwerk-verlag.de/unix_guru) - Arnold Willemer (Online)
 
 
 ### VHDL
@@ -285,5 +285,5 @@
 
 ### Visual Basic
 
-* [Einstieg in Visual Basic 2012](http://openbook.rheinwerk-verlag.de/einstieg_vb_2012) - Thomas Theis (Online)
-* [Visual Basic 2008](http://openbook.rheinwerk-verlag.de/visualbasic_2008) Andreas Kuehnel, Stephan Leibbrandt (Online)
+* [Einstieg in Visual Basic 2012](https://openbook.rheinwerk-verlag.de/einstieg_vb_2012) - Thomas Theis (Online)
+* [Visual Basic 2008](https://openbook.rheinwerk-verlag.de/visualbasic_2008) Andreas Kuehnel, Stephan Leibbrandt (Online)
