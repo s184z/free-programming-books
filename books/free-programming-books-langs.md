@@ -1403,7 +1403,7 @@ Books on general-purpose programming that don't focus on a specific language are
 * [React with ASP.NET Core Tutorial](https://reactjs.net/getting-started/aspnetcore.html)
 * [React.js Tutorial: Now is Your Time to Try It, Right in Your Browser](https://codegeekz.com/react-js-tutorial/)
 * [Redux Tutorial](https://www.tutorialspoint.com/redux/) - Tutorials Point (HTML, PDF)
-* [SurviveJS - Webpack and React](http://survivejs.com)
+* [SurviveJS - Webpack and React](https://survivejs.com)
 * [The React Beginner's Handbook](https://flaviocopes.com/page/react-handbook/) - Flavio Copes (PDF, EPUB, Kindle) *(email address requested)*
 
 
@@ -1452,7 +1452,7 @@ Books on general-purpose programming that don't focus on a specific language are
 ### Julia
 
 * [Introducing Julia](https://en.wikibooks.org/wiki/Introducing_Julia) - Wikibooks (CC BY-SA)
-* [Julia by Example](http://samuelcolvin.github.io/JuliaByExample) - Samuel Colvin (GitHub repo)
+* [Julia by Example](https://samuelcolvin.github.io/JuliaByExample) - Samuel Colvin (GitHub repo)
 * [Julia Data Science](https://web.archive.org/web/20251215191015/https://juliadatascience.io/) - Jose Storopoli, Rik Huijzer, Lazaro Alonso (CC BY-NC-SA) *( :card_file_box: archived)*
 * [Julia language: a concise tutorial](https://syl1.gitbook.io/julia-language-a-concise-tutorial) - Antonello Lobianco (GitBook)
 * [Learn Julia in Y minutes](https://learnxinyminutes.com/docs/julia) - Leah Hanson (CC BY-SA)
@@ -1475,7 +1475,7 @@ Books on general-purpose programming that don't focus on a specific language are
 
 #### LaTeX
 
-* [Arbitrary LaTex Reference](http://latex.knobs-dials.com)
+* [Arbitrary LaTex Reference](https://latex.knobs-dials.com)
 * [Begin Latex in minutes](https://github.com/VoLuong/Begin-Latex-in-minutes)
 * [LaTeX](https://en.wikibooks.org/wiki/LaTeX) - Wikibooks (CC BY-SA)
 * [LaTex Notes for Professionals](https://goalkicker.com/LaTeXBook/) - Compiled from StackOverflow documentation (PDF) (CC BY-SA)
@@ -1484,8 +1484,8 @@ Books on general-purpose programming that don't focus on a specific language are
 
 #### TeX
 
-* [Notes On Programming in TeX](http://pgfplots.sourceforge.net/TeX-programming-notes.pdf) - Christian Feursänger (PDF)
-* [TeX by Topic, A TeXnician's Reference](http://eijkhout.net/texbytopic/texbytopic.html) - Victor Eijkhout
+* [Notes On Programming in TeX](https://pgfplots.sourceforge.net/TeX-programming-notes.pdf) - Christian Feursänger (PDF)
+* [TeX by Topic, A TeXnician's Reference](https://eijkhout.net/texbytopic/texbytopic.html) - Victor Eijkhout
 * [TeX for the Impatient](https://www.gnu.org/software/teximpatient/) - Paul Abrahams, Kathryn Hargreaves, Karl Berry
 
 
@@ -1502,8 +1502,8 @@ Books on general-purpose programming that don't focus on a specific language are
 
 ### Limbo
 
-* [Inferno Programming With Limbo](http://doc.cat-v.org/inferno/books/inferno_programming_with_limbo/)
-* [Limbo’s documentation](http://resibots.eu/limbo/#limbo-s-documentation)
+* [Inferno Programming With Limbo](https://doc.cat-v.org/inferno/books/inferno_programming_with_limbo/)
+* [Limbo’s documentation](https://resibots.eu/limbo/#limbo-s-documentation)
 
 
 ### Linux
