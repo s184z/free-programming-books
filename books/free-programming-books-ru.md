@@ -385,7 +385,7 @@
 ### LaTeX
 
 * [LaTeX за три дня](http://www.stolyarov.info/books/pdf/latex3days.pdf) - Андрей Столяров (PDF)
-* [LaTeX, GNU/Linux и русский стиль (сборник статей)](http://www.inp.nsk.su/~baldin/LaTeX/index.html)
+* [LaTeX, GNU/Linux и русский стиль (сборник статей)](https://www.inp.nsk.su/~baldin/LaTeX/index.html)
 
 
 ### Lisp
@@ -396,7 +396,7 @@
 
 ### MetaPost
 
-* [Создание иллюстраций в MetaPost](http://www.inp.nsk.su/~baldin/mpost/index.html)
+* [Создание иллюстраций в MetaPost](https://www.inp.nsk.su/~baldin/mpost/index.html)
 
 
 ### .NET
@@ -411,9 +411,9 @@
 
 ### NoSQL
 
-* [Маленькая книга о MongoDB](http://www.pvsm.ru/download/mongodb-ru.pdf) - Карл Сегуин (PDF)
+* [Маленькая книга о MongoDB](https://www.pvsm.ru/download/mongodb-ru.pdf) - Карл Сегуин (PDF)
 * [Маленькая книга о Redis](https://github.com/kondratovich/the-little-redis-book/blob/master/ru/redis.md) - Карл Сегуин
-* [Руководство по MongoDB](http://proselyte.net/tutorials/mongodb) - Евгений Сулейманов
+* [Руководство по MongoDB](https://proselyte.net/tutorials/mongodb) - Евгений Сулейманов
 
 
 ### Objective-C
@@ -425,8 +425,8 @@
 
 ### Perl
 
-* [Введение в Perl](http://www.opennet.ru/docs/RUS/perl-maslov/) - Маслов Владимир Викторович
-* [Краткий экскурс в Perl-программирование](http://www.opennet.ru/docs/RUS/perl_help/) - Докучаев Дмитрий
+* [Введение в Perl](https://www.opennet.ru/docs/RUS/perl-maslov/) - Маслов Владимир Викторович
+* [Краткий экскурс в Perl-программирование](https://www.opennet.ru/docs/RUS/perl_help/) - Докучаев Дмитрий
 * [Pragmatic Perl](http://pragmaticperl.com) - журнал
 
 
@@ -438,7 +438,7 @@
 * [Самоучитель (учебник) по PHP](http://www.php-s.ru/self-teacher)
 * [Учебник по PHP](https://coderlessons.com/tutorials/veb-razrabotka/vyuchit-php/uchebnik-po-php)
 * [Учебник по PHP 7](https://coderlessons.com/tutorials/veb-razrabotka/vyuchit-php-7/uchebnik-po-php-7)
-* [PHP: Правильный Путь](http://getjump.github.io/ru-php-the-right-way)
+* [PHP: Правильный Путь](https://getjump.github.io/ru-php-the-right-way)
 
 
 #### CakePHP
@@ -480,7 +480,7 @@
 * [Пишем Telegram-ботов на Python (v2)](https://mastergroosha.github.io/telegram-tutorial-2/) - MasterGroosha
 * [Руководство по языку программирования Python](https://metanit.com/python/tutorial) - Евгений Попов
 * [Самоучитель Python](https://pythonworld.ru/samouchitel-python) (PDF)
-* [Укус Питона](http://wombat.org.ua/AByteOfPython) - Swaroop C H
+* [Укус Питона](https://wombat.org.ua/AByteOfPython) - Swaroop C H
 * [Учебник Python 2.6](https://ru.wikibooks.org/wiki/Учебник_Python_2.6) - Викиучебник
 * [Problem Solving with Algorithms and Data Structures](https://aliev.github.io/runestone)
 * [Python. Введение в объектно-ориентированное программирование](https://web.archive.org/web/20200131165058/https://younglinux.info/oopython.php) - C. Шапошникова *( :card_file_box: archived)*
@@ -513,7 +513,7 @@
 
 ### R
 
-* [Анализ данных с R](http://www.inp.nsk.su/~baldin/DataAnalysis/index.html)
+* [Анализ данных с R](https://www.inp.nsk.su/~baldin/DataAnalysis/index.html)
 * [Наглядная статистика. Используем R!](https://cran.r-project.org/doc/contrib/Shipunov-rbook.pdf) (PDF)
 * [Рандомизация и бутстреп: статистический анализ в биологии и экологии с использованием R.](https://web.archive.org/web/20240714101645/http://www.ievbras.ru/ecostat/Kiril/Article/A32/Starb.pdf) (PDF) *( :card_file_box: archived)*
 
