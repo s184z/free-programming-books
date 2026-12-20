@@ -21,14 +21,14 @@
 ### Информационные технологии и безопасность
 
 * [Квант безопасности](https://soundcloud.com/nikita-remezov) (Podcast)
-* [LinkMeUp](http://linkmeup.ru) (Podcast)
+* [LinkMeUp](https://linkmeup.ru) (Podcast)
 * [Noise Security Bit](https://noisebit.podster.fm) (Podcast)
 * [uWebDesign](https://uwebdesign.ru) (Podcast)
 
 
 ### Новости и Разработка ПО
 
-* [Две Столицы - Уютный подкаст IT панков](http://www.2capitals.space) (Podcast)
+* [Две Столицы - Уютный подкаст IT панков](https://www.2capitals.space) (Podcast)
 * [Запуск завтра](https://libolibo.ru/zapuskzavtra) (Podcast)
 * [Как делают игры](https://kdicast.com) (Podcast)
 * [Новый подкаст (2)_после правок.final.doc](https://newpodcast2.live) (Podcast)
@@ -62,7 +62,7 @@
 
 ### Gulp
 
-* [Скринкаст по Gulp](http://learn.javascript.ru/screencast/gulp) - Илья Кантор (Screencast)
+* [Скринкаст по Gulp](https://learn.javascript.ru/screencast/gulp) - Илья Кантор (Screencast)
 
 
 ### Java
@@ -83,7 +83,7 @@
 * [Devschacht](https://soundcloud.com/devschacht) (Podcast)
 * [Frontflip](http://frontflip.me) (Podcast)
 * [JavaScript для начинающих](http://www.magisters.org/education/course/js-for-beginners) (Screencast)
-* [RadioJS](http://radiojs.ru) (Podcast)
+* [RadioJS](https://radiojs.ru) (Podcast)
 * [UnderJS podcast](https://underjs.ru) (Podcast)
 * [Webstandards](https://soundcloud.com/web-standards) (Podcast)
 
@@ -95,7 +95,7 @@
 
 #### React.js
 
-* [Основы React.js](http://learn.javascript.ru/screencast/react) - Роман Якобчук (Screencast)
+* [Основы React.js](https://learn.javascript.ru/screencast/react) - Роман Якобчук (Screencast)
 * [Пятиминутка React](http://5minreact.ru) (Podcast)
 
 
@@ -119,9 +119,9 @@
 
 ### Ruby
 
-* [RubyNoName Podcast](http://rubynoname.ru) (Podcast)
-* [RubySchool (Ruby, Rails)](http://rubyschool.us) - Роман Пушкин (Screencast)
-* [RWPod Podcast](http://rwpod.com) (Podcast)
+* [RubyNoName Podcast](https://rubynoname.ru) (Podcast)
+* [RubySchool (Ruby, Rails)](https://rubyschool.us) - Роман Пушкин (Screencast)
+* [RWPod Podcast](https://rwpod.com) (Podcast)
 
 
 ### Webpack
