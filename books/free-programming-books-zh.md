@@ -437,17 +437,17 @@
 
 ### HTML and CSS
 
-* [前端代码规范](http://alloyteam.github.io/CodeGuide/) - 腾讯AlloyTeam团队
+* [前端代码规范](https://alloyteam.github.io/CodeGuide/) - 腾讯AlloyTeam团队
 * [通用 CSS 笔记、建议与指导](https://github.com/chadluo/CSS-Guidelines/blob/master/README.md)
-* [学习CSS布局](http://zh.learnlayout.com)
+* [学习CSS布局](https://zh.learnlayout.com)
 * [Bootstrap 4 繁體中文手冊](https://bootstrap.hexschool.com) - 六角學院
 * [Bootstrap 5 繁體中文手冊](https://bootstrap5.hexschool.com) - 六角學院
 * [CSS3 Tutorial 《CSS3 教程》](https://github.com/waylau/css3-tutorial)
 * [CSS参考手册](http://css.doyoe.com)
-* [Emmet 文档](http://yanxyz.github.io/emmet-docs/)
+* [Emmet 文档](https://yanxyz.github.io/emmet-docs/)
 * [HTML5 教程](http://www.w3school.com.cn/html5/index.asp)
-* [HTML和CSS编码规范](http://codeguide.bootcss.com)
-* [Sass Guidelines 中文](http://sass-guidelin.es/zh/)
+* [HTML和CSS编码规范](https://codeguide.bootcss.com)
+* [Sass Guidelines 中文](https://sass-guidelin.es/zh/)
 
 
 ### iOS
@@ -455,7 +455,7 @@
 * [网易斯坦福大学公开课：iOS 7应用开发字幕文件](https://github.com/jkyin/Subtitle)
 * [Google Objective-C Style Guide 中文版](http://zh-google-styleguide.readthedocs.org/en/latest/google-objc-styleguide/)
 * [iOS开发60分钟入门](https://github.com/qinjx/30min_guides/blob/master/ios.md)
-* [iPhone 6 屏幕揭秘](http://wileam.com/iphone-6-screen-cn/)
+* [iPhone 6 屏幕揭秘](https://wileam.com/iphone-6-screen-cn/)
 
 
 ### Java
@@ -465,7 +465,7 @@
 * [Activiti 5.x 用户指南](https://github.com/waylau/activiti-5.x-user-guide)
 * [Apache MINA 2 用户指南](https://github.com/waylau/apache-mina-2.x-user-guide)
 * [Apache Shiro 用户指南](https://github.com/waylau/apache-shiro-1.2.x-reference)
-* [Google Java编程风格指南](http://hawstein.com/2014/01/20/google-java-style/)
+* [Google Java编程风格指南](https://hawstein.com/2014/01/20/google-java-style/)
 * [H2 Database 教程](https://github.com/waylau/h2-database-doc)
 * [Java 编程思想](https://java.quanke.name) - quanke
 * [Java 编码规范](https://github.com/waylau/java-code-conventions)
@@ -486,7 +486,7 @@
 
 ### JavaScript
 
-* [命名函数表达式探秘](http://justjavac.com/named-function-expressions-demystified.html) - kangax、为之漫笔(翻译) (原始地址无法打开，所以此处地址为justjavac博客上的备份)
+* [命名函数表达式探秘](https://justjavac.com/named-function-expressions-demystified.html) - kangax、为之漫笔(翻译) (原始地址无法打开，所以此处地址为justjavac博客上的备份)
 * [你不知道的JavaScript](https://github.com/getify/You-Dont-Know-JS/tree/1ed-zh-CN)
 * [现代 JavaScript 教程](https://zh.javascript.info) - Ilya Kantor
 * [学用 JavaScript 设计模式](http://www.oschina.net/translate/learning-javascript-design-patterns) - 开源中国
@@ -505,7 +505,7 @@
 > :information_source: See also &#8230; [Angular](#angular)
 
 * [构建自己的AngularJS](https://github.com/xufei/Make-Your-Own-AngularJS/blob/master/01.md) - Xu Fei (HTML)
-* [在Windows环境下用Yeoman构建AngularJS项目](http://www.waylau.com/build-angularjs-app-with-yeoman-in-windows/) - Way Lau (HTML)
+* [在Windows环境下用Yeoman构建AngularJS项目](https://www.waylau.com/build-angularjs-app-with-yeoman-in-windows/) - Way Lau (HTML)
 * [AngularJS入门教程](https://github.com/zensh/AngularjsTutorial_cn) - Yan Qing, Hou Zhenyu, 速冻沙漠 (HTML) ( :card_file_box: *archived*)
 * [AngularJS最佳实践和风格指南](https://github.com/mgechev/angularjs-style-guide/blob/master/README-zh-cn.md) - Minko Gechev, Xuefeng Zhu, Shintaro Kaneko, et al. (HTML)
 
