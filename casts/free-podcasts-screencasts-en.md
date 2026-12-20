@@ -202,7 +202,7 @@
 * [JS Party](https://changelog.com/jsparty) - Jerod Santo, Nick Nisi, Amelia Wattenberger, Kevin Ball, Divya, Feross Aboukhadijeh, Amal Hussein, Christopher Hiller, Ali Spittel, et al. (podcast)
 * [Ladybug Podcast](https://www.ladybug.dev) - Emma Bostian, Sidney Buckner, Kelly Vaughn, and Ali Spittel (podcast)
 * [Modern Web](https://www.thisdot.co/modern-web) - This Dot Labs (podcast)
-* [Node Tuts - Node.JS Video Tutorials](http://nodetuts.com) - YLD Ltd. (screencast)
+* [Node Tuts - Node.JS Video Tutorials](https://nodetuts.com) - YLD Ltd. (screencast)
 * [Purrfect.dev](https://anchor.fm/purrfect-dev) - Developers (podcast)
 * [Real Talk JavaScript](https://realtalkjavascript.simplecast.fm) - John Papa, Ward Bell, Craig Shoemaker, Dan Wahlin (podcast)
 * [ShopTalk](https://shoptalkshow.com) - Dave Rupert, Chris Coyier. (podcast)
@@ -261,7 +261,7 @@
 
 * [freeCodeCamp - Tutorial for Beginners](https://www.youtube.com/watch?v=F9UC9DY-vIU) - Nate Ebel (screencast)
 * [Kotlin Beginners Tutorials](https://www.youtube.com/playlist?list=PLpg00ti3ApRweIhdOI4VCFFStx4uXC__u) - Peter Sommerhoff (screencast)
-* [Talking Kotlin](http://talkingkotlin.com) - Hadi Hariri, JetBrains community (podcast)
+* [Talking Kotlin](https://talkingkotlin.com) - Hadi Hariri, JetBrains community (podcast)
 
 
 ### Language Agnostic
@@ -355,9 +355,9 @@
 * [Emerj: The AI in Business Podcast](https://emerj.com/artificial-intelligence-podcast/) - Daniel Faggella (podcast)
 * [Emerj: The AI in Financial Services Podcast](https://emerj.com/ai-in-financial-services-podcast/) - Daniel Faggella (podcast)
 * [High-performance computing and AI podcast](https://developer.ibm.com/podcasts/high-performance-computing-and-ai-podcast/) - IBM (podcast)
-* [Learning Machines 101](http://www.learningmachines101.com) - Richard M. Golden (podcast)
+* [Learning Machines 101](https://www.learningmachines101.com) - Richard M. Golden (podcast)
 * [Machine learning](https://anchor.fm/david-nishimoto) - David Nishimoto (podcast)
-* [Talking Machines](http://www.thetalkingmachines.com) - Katherine Gorman, Neil Lawrence (podcast)
+* [Talking Machines](https://www.thetalkingmachines.com) - Katherine Gorman, Neil Lawrence (podcast)
 * [The AI Podcast](https://blogs.nvidia.com/ai-podcast/) - NVIDIA, Noah Kravitz (podcast)
 * [Tic-Tac-Toe the Hard Way](https://pair.withgoogle.com/thehardway/) - Google's People + AI Research team (podcast)
 * [TWIML AI Podcast](https://twimlai.com/shows/) - Sam Charrington (podcast)
@@ -376,7 +376,7 @@
 * [PHP Podcasts](https://www.phppodcasts.com) - Jacob Bennett, Michael Dyrynda, Joel Clermont, Aaron Saray, Eric Van Johnson, John Congdon, Tom Rideout, Derick Rethans (podcast)
 * [PHP Roundtable](https://www.phproundtable.com) - Sammy Kaye Powers (podcast)
 * [PHP Town Hall](https://phptownhall.com) - Ben Edmunds, Matt Trask (podcast)
-* [Sound of Symfony](http://www.soundofsymfony.com) - Magnus Nordlander, Tobias Nyholm (podcast)
+* [Sound of Symfony](https://www.soundofsymfony.com) - Magnus Nordlander, Tobias Nyholm (podcast)
 * [Voices of the ElePHPant](https://voicesoftheelephpant.com) - Cal Evans, Khayrattee Wasseem (podcast)
 
 
@@ -412,7 +412,7 @@
 
 * [Code with Jason](https://www.codewithjason.com/rails-with-jason-podcast/) - Jason Swett (podcast)
 * [Drifting Ruby](https://www.driftingruby.com/episodes?free=true&pro=false) - Dave Kimura (screencast)
-* [Railscasts](http://railscasts.com) - Ryan Bates (screencast)
+* [Railscasts](https://railscasts.com) - Ryan Bates (screencast)
 * [Remote Ruby](https://remoteruby.com) - Chris Oliver, Jason Charnes, Andrew Mason (podcast)
 * [Ruby for All](https://rubyforall.com) - Andrew Mason, Julie J (podcast)
 * [Ruby Rogues](https://topenddevs.com/podcasts/ruby-rogues/) - Charles Max Wood, Dave Kimura, Valentino Stoll, Luke Stutters, John Epperson, Sam Livingston-Gray, Avdi Grimm, Aaron Patterson, James Edward Gray, Katrina Owen (podcast)
@@ -423,7 +423,7 @@
 
 ### Rust
 
-* [New Rustacean](http://www.newrustacean.com) - Chris Krycho (podcast)
+* [New Rustacean](https://www.newrustacean.com) - Chris Krycho (podcast)
 * [Rusty Radio](https://soundcloud.com/posix4e) - Alex Newman (podcast)
 * [The Rustacean Station Podcast](https://rustacean-station.org) - Allen Wyma, Tim McNamara, Sean Chen, et al. (podcast)
 
