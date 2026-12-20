@@ -38,8 +38,8 @@
 
 ### Android
 
-* [Android Developers Backstage](http://androidbackstage.blogspot.com) - Chet Haase, Tor Norbye, Romain Guy, Nick Butcher, et al. Android Developers team (podcast)
-* [Fragmented Podcast](http://fragmentedpodcast.com) - Donn Felker, Kaushik Gopal (podcast)
+* [Android Developers Backstage](https://androidbackstage.blogspot.com) - Chet Haase, Tor Norbye, Romain Guy, Nick Butcher, et al. Android Developers team (podcast)
+* [Fragmented Podcast](https://fragmentedpodcast.com) - Donn Felker, Kaushik Gopal (podcast)
 * [Now in Android](https://nowinandroid.libsyn.com) - Chet Haase, Dan Galpin, Manuel Vivo, Meghan Mehta, et al. Android Developers team (podcast)
 * [The complete Android Application Development Course - Work Great in 2020](https://www.youtube.com/playlist?list=PLknSwrodgQ72X4sKpzf5vT8kY80HKcUSe) - Android Developer (screencast)
 
@@ -62,14 +62,14 @@
 * [C++ STL by example](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp5oH3mrr4IlFBn03rjS-gN1) - Douglas Schmidt (screencast)
 * [C++ STL: The ONLY Video You Need \| Compulsory for DSA/CP](https://www.youtube.com/watch?v=PZogbfU4X5E) - Utkarsh Gupta (screencast)
 * [cpp.chat](https://cpp.chat) - Jon Kalb, Phil Nash (podcast)
-* [CppCast](http://cppcast.com) - Conor Hoekstra, Jason Turner, JeanHeyd Meneide, Matt Godbolt, Rob Irving (podcast)
+* [CppCast](https://cppcast.com) - Conor Hoekstra, Jason Turner, JeanHeyd Meneide, Matt Godbolt, Rob Irving (podcast)
 * [No Diagnostic Required](https://nodiagnosticrequired.tv) - Anastasia Kazakova, Phil Nash (podcast)
 
 
 ### Clojure
 
 * [ClojureScript Podcast](https://clojurescriptpodcast.com) - Jacek Schae (podcast)
-* [Parens of the Dead](http://www.parens-of-the-dead.com) - Magnar Sveen, Elisabeth Irgens (screencast)
+* [Parens of the Dead](https://www.parens-of-the-dead.com) - Magnar Sveen, Elisabeth Irgens (screencast)
 
 
 ### Cloud computing
@@ -86,13 +86,13 @@
 * [Data Engineering Podcast](https://www.dataengineeringpodcast.com) - Tobias Macey (podcast)
 * [Data Futurology - Leadership And Strategy in Artificial Intelligence, Machine Learning, Data Science](https://www.datafuturology.com/podcasts) - Felipe Flores (podcast)
 * [Data Skeptic](https://dataskeptic.com/episodes) - Kyle Polich (podcast)
-* [Data Stories - a podcast on data\+visualization](http://datastori.es) - Enrico Bertini, Moritz Stefaner, Sandra Rendgen, Florian Wöhrl, Destry Sibley (podcast)
+* [Data Stories - a podcast on data\+visualization](https://datastori.es) - Enrico Bertini, Moritz Stefaner, Sandra Rendgen, Florian Wöhrl, Destry Sibley (podcast)
 * [DataFramed](https://www.datacamp.com/community/podcast) - Martijn Theuwissen, et al. Datacamp team (podcast)
 * [Learning Machines 101](https://www.learningmachines101.com) - Richard M. Golden (podcast)
 * [Linear Digressions](https://www.lineardigressions.com) - Katie, Ben (podcast)
 * [Not So Standard Deviations](https://nssdeviations.com) - Roger Peng, Hilary Parker (podcast)
 * [O'Reilly Data Show Podcast](https://www.oreilly.com/topics/oreilly-data-show-podcast) - Ben Lorica (podcast)
-* [Partially Derivative](http://partiallyderivative.com) - Chris Albon, Jonathon Morgan, Vidya Spandana (podcast)
+* [Partially Derivative](https://partiallyderivative.com) - Chris Albon, Jonathon Morgan, Vidya Spandana (podcast)
 * [Super Data Science](https://www.superdatascience.com/podcast/) (podcast)
 * [Talking Machines](https://www.thetalkingmachines.com) - Katherine Gorman, Neil Lawrence (podcast)
 * [The Banana Data Podcast](https://banana-data.buzzsprout.com) - Triveni Gandhi, Christopher Peter Makris, Corey Strausman (podcast)
@@ -121,7 +121,7 @@
 ### Erlang
 
 * [Erlang Factory SF Bay 2015](https://www.youtube.com/playlist?list=PLWbHc_FXPo2h0sJW6X2RZDtT1ndw6KKpQ) - Erlang Solutions (screencast)
-* [Functions \+ Messages \+ Concurrency \= Erlang](http://www.infoq.com/presentations/joe-armstrong-erlang-qcon08) - Joe Armstrong (screencast)
+* [Functions \+ Messages \+ Concurrency \= Erlang](https://www.infoq.com/presentations/joe-armstrong-erlang-qcon08) - Joe Armstrong (screencast)
 * [Thinking like an Erlanger](https://www.youtube.com/watch?v=6sBL1kHoMoo) - Torben Hoffmann, Erlang Solutions (screencast)
 
 
@@ -171,7 +171,7 @@
 ### IDE and editors
 
 * [Emacs Cast](https://emacscast.org) - Rakhim Davletkaliyev (podcast)
-* [Emacs Rocks!](http://emacsrocks.com) - Christian Johansen (screencast)
+* [Emacs Rocks!](https://emacsrocks.com) - Christian Johansen (screencast)
 * [Free screencasts about the text editor Vim](http://vimcasts.org) - Drew Neil (screencast)
 * [PHPStorm Tips & Tricks](https://www.youtube.com/playlist?list=PLk9WlAgeZoTfHdJUv75-5grVQf4ijIrzw) - Christoph Rumpel (screencast)
 * [vim Hacking](https://www.youtube.com/playlist?list=PL-p5XmQHB_JSTaEPygu1DZjuFfb704Uv7) - Luke Smith (screencast)
