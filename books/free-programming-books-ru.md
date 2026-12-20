@@ -83,15 +83,15 @@
 
 * [Введение в методы машинной обработки данных](https://mkurnosov.net/files/dsa-book-2020.pdf) - Курносов М.Г. (PDF)
 * [Операционные системы](https://vseloved.github.io/pdf/os-ru.pdf) - Всеволод Дёмкин (PDF)
-* [Параллельные технологии](http://www.inp.nsk.su/~baldin/Parallel/index.html) - Евгений Балдин (PDF)
+* [Параллельные технологии](https://www.inp.nsk.su/~baldin/Parallel/index.html) - Евгений Балдин (PDF)
 * [Программирование: введение в профессию](http://stolyarov.info/books/programming_intro) - Столяров Андрей Викторович (PDF)
-* [Руководство по HTTP](http://proselyte.net/tutorials/http-tutorial) - Евгений Сулейманов
-* [Руководство по SOAP](http://proselyte.net/tutorials/soap-tutorial) - Евгений Сулейманов
+* [Руководство по HTTP](https://proselyte.net/tutorials/http-tutorial) - Евгений Сулейманов
+* [Руководство по SOAP](https://proselyte.net/tutorials/soap-tutorial) - Евгений Сулейманов
 * [Структура и интерпретация компьютерных программ](http://newstar.rinet.ru/~goga/sicp/sicp-ru-screen.pdf) - Гарольд Абельсон, Джералд Джей Сассман (PDF)
 * [Тестирование программного обеспечения. Базовый курс.](http://svyatoslav.biz/software_testing_book/) - Святослав Куликов (PDF)
-* [Эффективные алгоритмы и сложность вычислений](http://discopal.ispras.ru/Ru.book-advanced-algorithms.htm) - Кузюрин Н.Н., Фомин С.А.
+* [Эффективные алгоритмы и сложность вычислений](https://discopal.ispras.ru/Ru.book-advanced-algorithms.htm) - Кузюрин Н.Н., Фомин С.А.
 * [E-maxx.ru: Сборник алгоритмов с примерами на C++](http://e-maxx.ru/upload/e-maxx_algo.pdf) (PDF)
-* [Scrum и XP: заметки с передовой](http://scrum.org.ua/wp-content/uploads/2008/12/scrum_xp-from-the-trenches-rus-final.pdf) (PDF)
+* [Scrum и XP: заметки с передовой](https://scrum.org.ua/wp-content/uploads/2008/12/scrum_xp-from-the-trenches-rus-final.pdf) (PDF)
 
 
 #### Архитектура приложений
@@ -102,12 +102,12 @@
 #### Облачные вычисления
 
 * [Программирование Cloud Native. Микросервисы, Docker и Kubernetes](https://ipsoftware.ru/books/cloud-k8s/) - Иван Портянкин (PDF, EPUB, MOBI)
-* [Разработка мультитенантных приложений для облака, издание 3-е](http://www.microsoft.com/ru-ru/download/details.aspx?id=29263) - Доминик Беттс, Алекс Хомер, Алехандро Езерски, Масаши Нарумото, Ганц Чжан (PDF)
+* [Разработка мультитенантных приложений для облака, издание 3-е](https://www.microsoft.com/ru-ru/download/details.aspx?id=29263) - Доминик Беттс, Алекс Хомер, Алехандро Езерски, Масаши Нарумото, Ганц Чжан (PDF)
 
 
 #### Парадигмы программирования
 
-* [Введение в функциональное программирование](http://funprog-ru.github.io) - John Harrison
+* [Введение в функциональное программирование](https://funprog-ru.github.io) - John Harrison
 * [Практика функционального программирования](https://www.fprog.ru) - журнал
 * [Рефакторинг на максималках](https://github.com/bespoyasov/refactor-like-a-superhero-online-book/blob/main/manuscript-ru/README.md) - Александр Беспоясов
 
@@ -120,7 +120,7 @@
 #### Работа с сетью
 
 * [Анатомия Tor](https://github.com/aleff-github/onion-routing-anatomy/releases/tag/v1.0.0-ru) - Alessandro Greco (PDF, EPUB)
-* [Наука о Сетях](http://networksciencebook.com) - Альберто Лазло-Барабаси *( :construction: в процессе написания)*
+* [Наука о Сетях](https://networksciencebook.com) - Альберто Лазло-Барабаси *( :construction: в процессе написания)*
 * [Разъяснение HTTP2](https://github.com/vlet/http2-explained/blob/master/http2.ru.pdf?raw=true) - Даниэль Штенберг (PDF)
 * [IPv6 для знатоков IPv4](https://sites.google.com/site/yartikhiy/home/ipv6book) - Ярослав Тихий (PDF, HTML, EPUB)
 
@@ -132,7 +132,7 @@
 
 #### Экосистема открытого исходного кода
 
-* [Архитектура приложений с открытым исходным кодом](http://rus-linux.net/MyLDP/BOOKS/Architecture-Open-Source-Applications/index.html) - Эми Браун и Грег Уилсон, перевод Ромоданова Н., Панина А. и Vlad (HTML)
+* [Архитектура приложений с открытым исходным кодом](https://rus-linux.net/MyLDP/BOOKS/Architecture-Open-Source-Applications/index.html) - Эми Браун и Грег Уилсон, перевод Ромоданова Н., Панина А. и Vlad (HTML)
 * [Документация по Markdown: Спецификация стандарта языка текстовой разметки](https://github.com/Cultus-Tenebrae/Markdown-documentation/releases/latest) - Изергиль Ван Дер Вельде (PDF)
 
 
