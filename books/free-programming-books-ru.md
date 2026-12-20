@@ -220,7 +220,7 @@
 * [Волшебство Git](http://www-cs-students.stanford.edu/~blynn/gitmagic/intl/ru) - Ben Lynn, `trl.:` Tikhon Tarnavsky, `trl.:` Mikhail Dymskov, et al. (HTML)
 * [Простое руководство по работе с Git](https://rogerdudler.github.io/git-guide/index.ru.html) - Roger Dudler, `trl.:` Dmitry Wolf (HTML)
 * [Руководство по Git](https://proselyte.net/tutorials/git) - Евгений Сулейманов (HTML)
-* [Pro Git](http://git-scm.com/book/ru/) - Scott Chacon, Ben Straub, et al. (HTML, PDF, EPUB, Kindle)
+* [Pro Git](https://git-scm.com/book/ru/) - Scott Chacon, Ben Straub, et al. (HTML, PDF, EPUB, Kindle)
 
 
 ### Go
@@ -236,7 +236,7 @@
 ### Haskell
 
 * [О Haskell по-человечески](https://www.ohaskell.guide) - Денис Шевченко
-* [Учебник по Haskell](http://anton-k.github.io/ru-haskell-book/book/home.html) - Антон Холомьёв
+* [Учебник по Haskell](https://anton-k.github.io/ru-haskell-book/book/home.html) - Антон Холомьёв
 * [Язык и библиотеки Haskell 98](http://www.haskell.ru) - Simon Peyton Jones
 * [Язык программирования Haskell: Учимся быть ленивыми](https://github.com/Number571/Haskell/tree/master/Book) - Г. Коваленко
 * [Haskell: введение в функциональное программирование](https://wiki.nsunc.com/_export/html/haskell) - В.Н. Власов
@@ -245,22 +245,22 @@
 ### HTML and CSS
 
 * [Руководство по HTML5 и CSS3](https://metanit.com/web/html5) - Евгений Попов
-* [Справочник по HTML](http://htmlbook.ru/html) - Влад Мержевич
-* [Справочник CSS](http://htmlbook.ru/css) - Влад Мержевич
+* [Справочник по HTML](https://htmlbook.ru/html) - Влад Мержевич
+* [Справочник CSS](https://htmlbook.ru/css) - Влад Мержевич
 * [CSS и CSS3](https://html5book.ru/css-css3) - Елена Назарова
 * [HTML и HTML5](https://html5book.ru/html-html5) - Елена Назарова
 
 
 #### Bootstrap
 
-* [Bootstrap 4](http://getbootstrap.ru/docs/v4-alpha)
+* [Bootstrap 4](https://getbootstrap.ru/docs/v4-alpha)
 
 
 ### Java
 
 * [Руководство по языку программирования Java](https://metanit.com/java/tutorial) - Евгений Попов
-* [Руководство по Java Core](http://proselyte.net/tutorials/java-core) - Евгений Сулейманов
-* [Руководство по Servlets](http://proselyte.net/tutorials/servlets) - Евгений Сулейманов
+* [Руководство по Java Core](https://proselyte.net/tutorials/java-core) - Евгений Сулейманов
+* [Руководство по Servlets](https://proselyte.net/tutorials/servlets) - Евгений Сулейманов
 * [Самоучитель по Java с нуля](https://vertex-academy.com/tutorials/ru/samouchitel-po-java-s-nulya/) - Vertex Academy
 * [Собеседование по Java Core](http://javastudy.ru/interview/list-of-question-java-interview)
 * [Собеседование по Java EE](http://javastudy.ru/interview/list-of-questions-javaee-interview)
@@ -268,14 +268,14 @@
 * [Учебник по Java 9](https://vertex-academy.com/tutorials/ru/java-9-uchebnik-teoriya-primery/) - Vertex Academy
 * [Учебник Java 8](https://urvanov.ru/2016/03/23/%D1%83%D1%87%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA-java-8) - Фёдор Урванов
 * [Язык Java 8](https://easyjava.ru/java/yazyk-java/)
-* [Java Basics](http://www.fandroid.info/tutorial-po-osnovam-yazyka-programmirovaniya-java-dlya-nachinayushhih/)
+* [Java Basics](https://www.fandroid.info/tutorial-po-osnovam-yazyka-programmirovaniya-java-dlya-nachinayushhih/)
 * [Java Programming for Kids, Parents and Grandparents](http://myflex.org/books/java4kids/java4kids.htm) - Yakov Fain
 
 
 #### Android
 
 * [Программирование под Android](https://metanit.com/java/android) - Евгений Попов
-* [Уроки по Android](http://startandroid.ru/ru/uroki/vse-uroki-spiskom.html)
+* [Уроки по Android](https://startandroid.ru/ru/uroki/vse-uroki-spiskom.html)
 
 
 #### EasyMock
