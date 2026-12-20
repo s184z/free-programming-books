@@ -321,7 +321,7 @@
 * [ExtendsClass](https://extendsclass.com/php.html)
 * [Online PHP editor](https://3v4l.org) - 3v4l
 * [PHPHub](https://phphub.net/sandbox/)
-* [PHPTester](http://phptester.net)
+* [PHPTester](https://phptester.net)
 * [SoloLearn](https://code.sololearn.com/php)
 
 
@@ -427,7 +427,7 @@
 * [Practice SQL](https://www.sql-practice.com)
 * [SQL Practice](https://pyspark.in/sql-practice/) - PySpark.in
 * [SQL Server Online Editor & Compiler](https://onecompiler.com/sqlserver) - OneCompiler
-* [SQLFiddle](http://sqlfiddle.com)
+* [SQLFiddle](https://sqlfiddle.com)
 * [SQLite Online](https://sqliteonline.com)
 
 
