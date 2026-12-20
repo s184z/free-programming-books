@@ -693,20 +693,20 @@
 
 ### R
 
-* [153分钟学会 R](http://cran.r-project.org/doc/contrib/Liu-FAQ.pdf) (PDF)
-* [统计学与 R 读书笔记](http://cran.r-project.org/doc/contrib/Xu-Statistics_and_R.pdf) (PDF)
+* [153分钟学会 R](https://cran.r-project.org/doc/contrib/Liu-FAQ.pdf) (PDF)
+* [统计学与 R 读书笔记](https://cran.r-project.org/doc/contrib/Xu-Statistics_and_R.pdf) (PDF)
 * [用 R 构建 Shiny 应用程序](https://web.archive.org/web/20200220023703/yanping.me/shiny-tutorial/) (《Building 'Shiny' Applications with R》中文版) *( :card_file_box: archived)*
-* [R 导论](http://cran.r-project.org/doc/contrib/Ding-R-intro_cn.pdf) (《An Introduction to R》中文版) (PDF)
+* [R 导论](https://cran.r-project.org/doc/contrib/Ding-R-intro_cn.pdf) (《An Introduction to R》中文版) (PDF)
 
 
 ### reStructuredText
 
-* [reStructuredText 入门](http://www.pythondoc.com/sphinx/rest.html)
+* [reStructuredText 入门](https://www.pythondoc.com/sphinx/rest.html)
 
 
 ### Ruby
 
-* [笨方法学 Ruby](http://lrthw.github.io)
+* [笨方法学 Ruby](https://lrthw.github.io)
 * [Rails 风格指南](https://github.com/JuanitoFatas/rails-style-guide/blob/master/README-zhCN.md)
 * [Ruby 风格指南](https://github.com/JuanitoFatas/ruby-style-guide/blob/master/README-zhCN.md)
 * [Ruby on Rails 实战圣经](https://ihower.tw/rails4/)
@@ -727,13 +727,13 @@
 
 ### Scala
 
-* [Effective Scala](http://twitter.github.io/effectivescala/index-cn.html)
-* [Scala 课堂](http://twitter.github.io/scala_school/zh_cn/index.html) (Twitter的Scala中文教程)
+* [Effective Scala](https://twitter.github.io/effectivescala/index-cn.html)
+* [Scala 课堂](https://twitter.github.io/scala_school/zh_cn/index.html) (Twitter的Scala中文教程)
 
 
 ### Scheme
 
-* [Scheme 入门教程](http://deathking.github.io/yast-cn/) (《Yet Another Scheme Tutorial》中文版)
+* [Scheme 入门教程](https://deathking.github.io/yast-cn/) (《Yet Another Scheme Tutorial》中文版)
 
 
 ### Scratch
@@ -744,10 +744,10 @@
 ### Shell
 
 * [Shell 编程范例](https://tinylab.gitbooks.io/shellbook/content) - 泰晓科技
-* [Shell 编程基础](http://wiki.ubuntu.org.cn/Shell%E7%BC%96%E7%A8%8B%E5%9F%BA%E7%A1%80)
+* [Shell 编程基础](https://wiki.ubuntu.org.cn/Shell%E7%BC%96%E7%A8%8B%E5%9F%BA%E7%A1%80)
 * [Shell 脚本编程30分钟入门](https://github.com/qinjx/30min_guides/blob/master/shell.md)
 * [shell-book](http://me.52fhy.com/shell-book/)
-* [The Linux Command Line 中文版](http://billie66.github.io/TLCL/book/)
+* [The Linux Command Line 中文版](https://billie66.github.io/TLCL/book/)
 
 
 ### Swift
