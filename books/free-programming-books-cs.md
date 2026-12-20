@@ -29,7 +29,7 @@
 
 ### Bash
 
-* [Bash očima Bohdana Milara](http://i.iinfo.cz/files/root/k/bash_ocima_bohdana_milara.pdf) (PDF)
+* [Bash očima Bohdana Milara](https://i.iinfo.cz/files/root/k/bash_ocima_bohdana_milara.pdf) (PDF)
 
 
 ### <a id="csharp"></a>C\#
@@ -41,12 +41,12 @@
 
 * [Moderní programování objektových aplikací v C++](https://akela.mendelu.cz/~xvencal2/CPP/opora.pdf) (PDF)
 * [Objektové programování v C++](http://media1.jex.cz/files/media1:49e6b94e79262.pdf.upl/07.%20Objektov%C3%A9%20programov%C3%A1n%C3%AD%20v%20C%2B%2B.pdf) (PDF)
-* [Programovací jazyky C a C++](http://homel.vsb.cz/~s1a10/educ/C_CPP/C_CPP_web.pdf) (PDF)
+* [Programovací jazyky C a C++](https://homel.vsb.cz/~s1a10/educ/C_CPP/C_CPP_web.pdf) (PDF)
 
 
 ### Java
 
-* [Java 5.0, novinky jazyka a upgrade aplikací](http://i.iinfo.cz/files/root/k/java-5-0-novinky-jazyka-a-upgrade-aplikaci.pdf) (PDF)
+* [Java 5.0, novinky jazyka a upgrade aplikací](https://i.iinfo.cz/files/root/k/java-5-0-novinky-jazyka-a-upgrade-aplikaci.pdf) (PDF)
 
 
 ### Git
@@ -63,8 +63,8 @@
 
 #### Algoritmy a datové struktury
 
-* [Průvodce labyrintem algoritmů](http://pruvodce.ucw.cz) - Martin Mareš, Tomáš Valla
-* [Základy algoritmizace](http://i.iinfo.cz/files/root/k/Zaklady_algorimizace.pdf) (PDF)
+* [Průvodce labyrintem algoritmů](https://pruvodce.ucw.cz) - Martin Mareš, Tomáš Valla
+* [Základy algoritmizace](https://i.iinfo.cz/files/root/k/Zaklady_algorimizace.pdf) (PDF)
 
 
 #### Bezpečnost
@@ -87,7 +87,7 @@
 
 #### Regulární výrazy
 
-* [Regulární výrazy](http://www.root.cz/knihy/regularni-vyrazy/) (PDF)
+* [Regulární výrazy](https://www.root.cz/knihy/regularni-vyrazy/) (PDF)
 
 
 #### Sítě
@@ -97,13 +97,13 @@
 
 ### LaTeX
 
-* [Ne příliš stručný úvod do systému LaTeX 2e](http://www.root.cz/knihy/ne-prilis-strucny-uvod-do-systemu-latex-2e/) (PDF)
+* [Ne příliš stručný úvod do systému LaTeX 2e](https://www.root.cz/knihy/ne-prilis-strucny-uvod-do-systemu-latex-2e/) (PDF)
 
 
 ### Linux
 
-* [Linux: Dokumentační projekt](http://www.root.cz/knihy/linux-dokumentacni-projekt/) (PDF)
-* [Učebnice ABCLinuxu](http://www.root.cz/knihy/ucebnice-abclinuxu/) (PDF)
+* [Linux: Dokumentační projekt](https://www.root.cz/knihy/linux-dokumentacni-projekt/) (PDF)
+* [Učebnice ABCLinuxu](https://www.root.cz/knihy/ucebnice-abclinuxu/) (PDF)
 
 
 #### Distribuce
