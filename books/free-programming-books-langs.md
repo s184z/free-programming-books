@@ -1815,8 +1815,8 @@ Books on general-purpose programming that don't focus on a specific language are
 * [Pascal Programming](https://en.wikibooks.org/wiki/Pascal_Programming) - Wikibooks
 * [Pascal Programming Reference Manual](https://public.support.unisys.com/aseries/docs/clearpath-mcp-17.0/pdf/86000080-103.pdf) - Unisys (PDF)
 * [Pascal Quick Reference](https://ksvi.mff.cuni.cz/~dingle/2017/pascal_reference.html)
-* [Turbo Pascal Reference Guide (1989)](http://bitsavers.org/pdf/borland/turbo_pascal/Turbo_Pascal_Version_5.0_Reference_Guide_1989.pdf) - Borland International (PDF)
-* [Vector Pascal, an Array Language](http://www.dcs.gla.ac.uk/~wpc/reports/compilers/compilerindex/vp-ver2.html) - Paul Cockshott, Greg Michaelson
+* [Turbo Pascal Reference Guide (1989)](https://bitsavers.org/pdf/borland/turbo_pascal/Turbo_Pascal_Version_5.0_Reference_Guide_1989.pdf) - Borland International (PDF)
+* [Vector Pascal, an Array Language](https://www.dcs.gla.ac.uk/~wpc/reports/compilers/compilerindex/vp-ver2.html) - Paul Cockshott, Greg Michaelson
 * [Vector Pascal Reference Manual](https://www.researchgate.net/publication/220177664_Vector_Pascal_reference_manual) (PDF)
 * [VSI Pascal for OpenVMS Reference Manual](https://web.archive.org/web/20230207090951/https://vmssoftware.com/docs/VSI_PASCAL_REF.pdf) - VMS Software (PDF) *( :card_file_box: archived)*
 
@@ -1825,26 +1825,26 @@ Books on general-purpose programming that don't focus on a specific language are
 
 * [Beginning Perl](https://www.perl.org/books/beginning-perl/)
 * [Data Munging with Perl](https://datamungingwithperl.com) (PDF)
-* [Embedding Perl in HTML with Mason](http://masonbook.houseabsolute.com/book/) - D. Rolsky, K. Williams
+* [Embedding Perl in HTML with Mason](https://masonbook.houseabsolute.com/book/) - D. Rolsky, K. Williams
 * [Essential Perl](https://web.archive.org/web/20260510194733/http://cslibrary.stanford.edu/108/EssentialPerl.pdf) (PDF) *( :card_file_box: archived)*
-* [Exploring Programming Language Architecture in Perl](http://www.billhails.net/Book/)
+* [Exploring Programming Language Architecture in Perl](https://www.billhails.net/Book/)
 * [Extreme Perl](https://www.extremeperl.org) - Robert Nagler (HTML, PDF)
-* [Higher-Order Perl](http://hop.perl.plover.com/book/) - M. J. Dominus (PDF)
+* [Higher-Order Perl](https://hop.perl.plover.com/book/) - M. J. Dominus (PDF)
 * [Impatient Perl](https://www.perl.org/books/impatient-perl/)
 * [Learning Perl The Hard Way](http://www.greenteapress.com/perl/)
 * [Modern Perl](http://modernperlbooks.com/books/modern_perl_2016/)
-* [Perl & LWP](http://lwp.interglacial.com/index.html)
+* [Perl & LWP](https://lwp.interglacial.com/index.html)
 * [Perl 5 Internals](http://www.faqs.org/docs/perl5int/)
-* [Perl for the Web](http://www.globalspin.com/thebook/) - C. Radcliff
+* [Perl for the Web](https://www.globalspin.com/thebook/) - C. Radcliff
 * [Perl Notes for Professionals](https://goalkicker.com/PerlBook/) - Compiled from StackOverflow Documentation (PDF)
 * [Perl one-liners cookbook](https://learnbyexample.github.io/learn_perl_oneliners/) - Sundeep Agarwal
 * [Perl Training Australia - Course Notes](http://perltraining.com.au/notes.html)
 * [Plack Handbook](http://handbook.plackperl.org)
 * [SDL::Manual Writing Games in Perl](https://github.com/PerlGameDev/SDL_Manual)
-* [Template Toolkit Documentation](http://template-toolkit.org/docs/index.html)
+* [Template Toolkit Documentation](https://template-toolkit.org/docs/index.html)
 * [The DBIx-Class Book](https://github.com/castaway/dbix-class-book)
-* [The PDL Book](http://sourceforge.net/projects/pdl/files/PDL_2013/PDL-Book/PDL-Book-20130322.pdf/download) (PDF)
-* [Web Client Programming with Perl](http://www.oreilly.com/openbook/webclient/)
+* [The PDL Book](https://sourceforge.net/projects/pdl/files/PDL_2013/PDL-Book/PDL-Book-20130322.pdf/download) (PDF)
+* [Web Client Programming with Perl](https://www.oreilly.com/openbook/webclient/)
 
 
 ### PHP
