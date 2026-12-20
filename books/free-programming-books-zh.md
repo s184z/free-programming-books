@@ -301,7 +301,7 @@
 
 * [Apache 中文手册](http://works.jinbuguo.com/apache/menu22/index.html)
 * [Nginx教程从入门到精通](http://www.ttlsa.com/nginx/nginx-stu-pdf/) - 运维生存时间 (PDF)
-* [Nginx开发从入门到精通](http://tengine.taobao.org/book/index.html) - 淘宝团队
+* [Nginx开发从入门到精通](https://tengine.taobao.org/book/index.html) - 淘宝团队
 
 
 ## 语言相关
@@ -333,7 +333,7 @@
 
 * [新概念 C 语言教程](https://github.com/limingth/NCCL)
 * [Beej's Guide to Network Programming 簡體中文版](https://beej-zhtw-gitbook.netdpi.net) - Brian "Beej Jorgensen" Hall, 廖亚伦译
-* [C 语言常见问题集](http://c-faq-chn.sourceforge.net/ccfaq/ccfaq.html)
+* [C 语言常见问题集](https://c-faq-chn.sourceforge.net/ccfaq/ccfaq.html)
 * [C 语言教程](https://wangdoc.com/clang/)
 * [C 语言入门教程](https://www.dotcpp.com/course/c/)
 * [Linux C 编程一站式学习](https://web.archive.org/web/20210514225440/http://docs.linuxtone.org/ebooks/C&CPP/c/) *( :card_file_box: archived)*
@@ -341,7 +341,7 @@
 
 ### <a id="csharp"></a>C\#
 
-* [精通C#(第6版)](http://book.douban.com/subject/24827879/)
+* [精通C#(第6版)](https://book.douban.com/subject/24827879/)
 
 
 ### <a id="cpp"></a>C++
@@ -350,11 +350,11 @@
 * [100个gdb小技巧](https://github.com/hellogcc/100-gdb-tips/blob/master/src/index.md)
 * [简单易懂的C魔法](https://web.archive.org/web/20210413213859/http://www.nowamagic.net/librarys/books/contents/c) *( :card_file_box: archived)*
 * [現代 C++ 101](https://hackmd.io/@lumynou5/CppTutorial-zh-tw) - Lumynous ( :construction: *in process*)
-* [像计算机科学家一样思考（C++版)](http://www.ituring.com.cn/book/1203) (《How To Think Like a Computer Scientist: C++ Version》中文版)
+* [像计算机科学家一样思考（C++版)](https://www.ituring.com.cn/book/1203) (《How To Think Like a Computer Scientist: C++ Version》中文版)
 * [C 语言编程透视](https://tinylab.gitbooks.io/cbook/content/)
 * [C/C++ Primer](https://github.com/andycai/cprimer) - andycai
 * [C++ 并发编程指南](https://github.com/forhappy/Cplusplus-Concurrency-In-Practice)
-* [C++ FAQ LITE(中文版)](http://www.sunistudio.com/cppfaq/)
+* [C++ FAQ LITE(中文版)](https://www.sunistudio.com/cppfaq/)
 * [C++ Primer 5th Answers](https://github.com/Mooophy/Cpp-Primer)
 * [C++ Template 进阶指南](https://github.com/wuye9036/CppTemplateTutorial)
 * [CGDB中文手册](https://github.com/leeyiw/cgdb-manual-in-chinese)
@@ -368,7 +368,7 @@
 
 * [CoffeeScript 编程风格指南](https://github.com/elrrrrrrr/coffeescript-style-guide/blob/master/README-ZH.md)
 * [CoffeeScript 编码风格指南](https://github.com/geekplux/coffeescript-style-guide)
-* [CoffeeScript 中文](http://coffee-script.org)
+* [CoffeeScript 中文](https://coffee-script.org)
 
 
 ### Dart
@@ -397,13 +397,13 @@
 
 ### Fortran
 
-* [Fortran77和90/95编程入门](http://micro.ustc.edu.cn/Fortran/ZJDing/)
+* [Fortran77和90/95编程入门](https://micro.ustc.edu.cn/Fortran/ZJDing/)
 
 
 ### Golang
 
 * [深入解析 Go](https://tiancaiamao.gitbooks.io/go-internals/content/zh) - tiancaiamao
-* [学习Go语言](http://mikespook.com/learning-go/)
+* [学习Go语言](https://mikespook.com/learning-go/)
 * [Go 编程基础](https://github.com/Unknwon/go-fundamental-programming)
 * [Go 官方文档翻译](https://github.com/golang-china/golangdoc.translations)
 * [Go 简易教程](https://github.com/songleo/the-little-go-book_ZH_CN) - Karl Seguin, `trl.:` Song Song Li (《[The Little Go Book](https://github.com/karlseguin/the-little-go-book) - Karl Seguin》中文版)
