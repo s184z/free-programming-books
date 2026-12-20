@@ -121,7 +121,7 @@
 * [GLUTによる「手抜き」OpenGL入門](https://www.wakayama-u.ac.jp/~tokoi/opengl/libglut.html) - 床井浩平
 * [iOS OpenGL ES プログラミングガイド](https://web.archive.org/web/20170616044853/https://developer.apple.com/jp/documentation/3DDrawing/Conceptual/OpenGLES_ProgrammingGuide/Introduction/Introduction.html) - Apple Developer (HTML) *( :card_file_box: archived)*
 * [はじめてのBlenderアドオン開発 (Blender 2.7版)](https://colorful-pico.net/introduction-to-addon-development-in-blender/2.7/) - nutti
-* [仮想物理実験室構築のためのOpenGL, WebGL, GLSL入門](http://www.natural-science.or.jp/laboratory/opengl_intro.php) - 遠藤理平
+* [仮想物理実験室構築のためのOpenGL, WebGL, GLSL入門](https://www.natural-science.or.jp/laboratory/opengl_intro.php) - 遠藤理平
 
 
 #### グラフィックユーザーインターフェイス
@@ -147,7 +147,7 @@
 
 #### セキュリティ
 
-* [RSA暗号体験入門](http://www.cybersyndrome.net/rsa) - CyberSyndrome
+* [RSA暗号体験入門](https://www.cybersyndrome.net/rsa) - CyberSyndrome
 * [ウェブ健康診断仕様](https://www.ipa.go.jp/files/000017319.pdf) - 独立行政法人 情報処理推進機構(IPA) (PDF)
 * [クラウドを支えるこれからの暗号技術](https://herumi.github.io/ango) - 光成滋生 (PDF)
 * [はやわかり RSA](https://www.mew.org/~kazu/doc/rsa.html) - 山本和彦
@@ -271,7 +271,7 @@
 * [C言語](https://ja.wikibooks.org/wiki/C%E8%A8%80%E8%AA%9E) - Wikibooks
 * [C言語のドキュメント](https://docs.microsoft.com/ja-jp/cpp/c-language) - Microsoft Docs
 * [C言語プログラミング入門](https://densan-labs.net/tech/clang) - @nishio_dens
-* [お気楽Ｃ言語プログラミング超入門](http://www.nct9.ne.jp/m_hiroi/linux/clang.html) - 広井誠
+* [お気楽Ｃ言語プログラミング超入門](https://www.nct9.ne.jp/m_hiroi/linux/clang.html) - 広井誠
 * [ゲーム作りで学ぶ！実践的C言語プログラミング](https://densan-labs.net/tech/game) - @nishio_dens
 * [苦しんで覚えるＣ言語](https://9cguide.appspot.com) - MMGames/森口将憲
 * [計算物理のためのC/C++言語入門](http://cms.phys.s.u-tokyo.ac.jp/~naoki/CIPINTRO) - 渡辺尚貴
@@ -286,8 +286,8 @@
 * [cpprefjp - C++ Reference Site in Japanese](https://cpprefjp.github.io)
 * [Google C++ スタイルガイド 日本語全訳](https://ttsuki.github.io/styleguide/cppguide.ja.html) - Benjy Weinberger, Craig Silverstein, Gregory Eitzmann, Mark Mentovai, Tashana Landray, `trl:` ttsuki
 * [Standard Template Library プログラミング](https://web.archive.org/web/20170607163002/http://episteme.wankuma.com/stlprog) - επιστημη
-* [お気楽Ｃ++プログラミング超入門](http://www.nct9.ne.jp/m_hiroi/linux/cpp.html) - 広井誠
-* [ロベールのＣ＋＋教室](http://www7b.biglobe.ne.jp/~robe/cpphtml) - ロベール
+* [お気楽Ｃ++プログラミング超入門](https://www.nct9.ne.jp/m_hiroi/linux/cpp.html) - 広井誠
+* [ロベールのＣ＋＋教室](https://www7b.biglobe.ne.jp/~robe/cpphtml) - ロベール
 * [江添亮のC++入門](https://ezoeryou.github.io/cpp-intro) - 江添亮
 
 
@@ -319,7 +319,7 @@
 ### Erlang
 
 * [Learn you some Erlang for great good!](https://www.ymotongpoo.com/works/lyse-ja/) - Fred Hebert, Yoshifumi Yamaguchi (HTML)
-* [お気楽 Erlang プログラミング入門](http://www.nct9.ne.jp/m_hiroi/func/erlang.html) - 広井誠
+* [お気楽 Erlang プログラミング入門](https://www.nct9.ne.jp/m_hiroi/func/erlang.html) - 広井誠
 
 
 ### Git
@@ -327,7 +327,7 @@
 * [git - 簡単ガイド](https://rogerdudler.github.io/git-guide/index.ja.html) - Roger Dudler, `trl.:` @nacho4d (HTML)
 * [Git ユーザマニュアル (バージョン 1.5.3 以降用)](https://cdn8.atwikiimg.com/git_jp/pub/git-manual-jp/Documentation/user-manual.html) - Yasuaki Narita
 * [GitHubカンニング・ペーパー](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.ja.md) - Tim Green, `trl.:` marocchino (HTML)
-* [Pro Git](http://git-scm.com/book/ja/) - Scott Chacon, `trl.:` 高木正弘 他 ([PDF](https://raw.github.com/progit-ja/progit/master/progit.ja.pdf), [EPUB](https://raw.github.com/progit-ja/progit/master/progit.ja.epub), [MOBI](https://raw.github.com/progit-ja/progit/master/progit.ja.mobi))
+* [Pro Git](https://git-scm.com/book/ja/) - Scott Chacon, `trl.:` 高木正弘 他 ([PDF](https://raw.github.com/progit-ja/progit/master/progit.ja.pdf), [EPUB](https://raw.github.com/progit-ja/progit/master/progit.ja.epub), [MOBI](https://raw.github.com/progit-ja/progit/master/progit.ja.mobi))
 * [Steins;Git 第二版](https://o2project.github.io/steins-git) - Shota Kubota
 * [サルでもわかるGit入門](https://backlog.com/ja/git-tutorial) - 株式会社ヌーラボ
 * [デザイナのための Git](https://github.com/hatena/Git-for-Designers) - はてな教科書
@@ -338,7 +338,7 @@
 
 * [Go Codereview Comments](https://knsh14.github.io/translations/go-codereview-comments) - Kenshi Kamata
 * [Go Web プログラミング](https://astaxie.gitbooks.io/build-web-application-with-golang/content/ja) - AstaXie
-* [お気楽 Go 言語プログラミング入門](http://www.nct9.ne.jp/m_hiroi/golang) - 広井誠
+* [お気楽 Go 言語プログラミング入門](https://www.nct9.ne.jp/m_hiroi/golang) - 広井誠
 * [サンプルで学ぶ Go 言語](https://www.spinute.org/go-by-example) - Mark McGranaghan, `trl:` spinute
 * [テスト駆動開発でGO言語を学びましょう](https://andmorefine.gitbook.io/learn-go-with-tests/) - Christopher James, `trl:` andmorefine
 * [とほほの Go 言語入門](https://www.tohoho-web.com/ex/golang.html) - 杜甫々
@@ -372,7 +372,7 @@
 * [Haskell のお勉強](https://www.shido.info/hs) - 紫藤貴文
 * [Haskell 基礎文法最速マスター](https://ruicc.hatenablog.jp/entry/20100131/1264905896) - @ruicc
 * [Haskellでわかる代数的構造](https://aiya000.gitbooks.io/haskell_de_groupstructure) - aiya000
-* [お気楽 Haskell プログラミング入門](http://www.nct9.ne.jp/m_hiroi/func/haskell.html) - 広井誠
+* [お気楽 Haskell プログラミング入門](https://www.nct9.ne.jp/m_hiroi/func/haskell.html) - 広井誠
 
 
 ### iOS
