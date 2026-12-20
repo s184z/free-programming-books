@@ -1049,17 +1049,17 @@ Books on general-purpose programming that don't focus on a specific language are
 
 ### J
 
-* [Arithmetic](http://www.jsoftware.com/books/pdf/arithmetic.pdf) - Kenneth E. Iverson (PDF)
-* [Brief Reference](http://www.jsoftware.com/books/pdf/brief.pdf) - Chris Burke and Clifford Reiter (PDF)
-* [Calculus](http://www.jsoftware.com/books/pdf/calculus.pdf) - Kenneth E. Iverson (PDF)
-* [Computers and Mathematical Notation](http://www.jsoftware.com/papers/camn.htm) - Kenneth E. Iverson
-* [Concrete Math Companion](http://www.jsoftware.com/books/pdf/cmc.pdf) - Kenneth E. Iverson (PDF)
-* [Easy J](http://www.jsoftware.com/books/pdf/easyj.pdf) - Linda Alvord, Norman Thomson (PDF) ([Word DOC](http://www.jsoftware.com/books/doc/easyj_doc.zip))
-* [Exploring Math](http://www.jsoftware.com/books/pdf/expmath.pdf) - Kenneth E. Iverson (PDF)
-* [J for C Programmers](http://www.jsoftware.com/help/jforc/contents.htm) - Henry Rich
-* [J Primer](http://www.jsoftware.com/help/primer/contents.htm)
-* [Learning J](http://www.jsoftware.com/help/learning/contents.htm) - Roger Stokes (online)
-* [Math for the Layman](http://www.jsoftware.com/books/pdf/mftl.zip) - Kenneth E. Iverson (zipped HTML+images)
+* [Arithmetic](https://www.jsoftware.com/books/pdf/arithmetic.pdf) - Kenneth E. Iverson (PDF)
+* [Brief Reference](https://www.jsoftware.com/books/pdf/brief.pdf) - Chris Burke and Clifford Reiter (PDF)
+* [Calculus](https://www.jsoftware.com/books/pdf/calculus.pdf) - Kenneth E. Iverson (PDF)
+* [Computers and Mathematical Notation](https://www.jsoftware.com/papers/camn.htm) - Kenneth E. Iverson
+* [Concrete Math Companion](https://www.jsoftware.com/books/pdf/cmc.pdf) - Kenneth E. Iverson (PDF)
+* [Easy J](https://www.jsoftware.com/books/pdf/easyj.pdf) - Linda Alvord, Norman Thomson (PDF) ([Word DOC](https://www.jsoftware.com/books/doc/easyj_doc.zip))
+* [Exploring Math](https://www.jsoftware.com/books/pdf/expmath.pdf) - Kenneth E. Iverson (PDF)
+* [J for C Programmers](https://www.jsoftware.com/help/jforc/contents.htm) - Henry Rich
+* [J Primer](https://www.jsoftware.com/help/primer/contents.htm)
+* [Learning J](https://www.jsoftware.com/help/learning/contents.htm) - Roger Stokes (online)
+* [Math for the Layman](https://www.jsoftware.com/books/pdf/mftl.zip) - Kenneth E. Iverson (zipped HTML+images)
 
 
 ### Java
