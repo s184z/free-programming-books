@@ -108,16 +108,16 @@
 
 #### Distribuce
 
-* [Gentoo Handbook česky](http://www.root.cz/knihy/gentoo-handbook-cesky/) (PDF)
-* [Instalace a konfigurace Debian Linuxu](http://www.root.cz/knihy/instalace-a-konfigurace-debian-linuxu/) (PDF)
-* [Mandriva Linux 2008 CZ](http://www.root.cz/knihy/mandriva-linux-2008-cz/) (PDF)
-* [Příručka uživatele Fedora 17](http://www.root.cz/knihy/prirucka-uzivatele-fedora-17/) (PDF)
-* [SUSE Linux: uživatelská příručka](http://www.root.cz/knihy/suse-linux-uzivatelska-prirucka/) (PDF)
+* [Gentoo Handbook česky](https://www.root.cz/knihy/gentoo-handbook-cesky/) (PDF)
+* [Instalace a konfigurace Debian Linuxu](https://www.root.cz/knihy/instalace-a-konfigurace-debian-linuxu/) (PDF)
+* [Mandriva Linux 2008 CZ](https://www.root.cz/knihy/mandriva-linux-2008-cz/) (PDF)
+* [Příručka uživatele Fedora 17](https://www.root.cz/knihy/prirucka-uzivatele-fedora-17/) (PDF)
+* [SUSE Linux: uživatelská příručka](https://www.root.cz/knihy/suse-linux-uzivatelska-prirucka/) (PDF)
 
 
 ### OpenSource
 
-* [Katedrála a tržiště](http://www.root.cz/knihy/katedrala-a-trziste/) (PDF)
+* [Katedrála a tržiště](https://www.root.cz/knihy/katedrala-a-trziste/) (PDF)
 * [Tvorba open source softwaru](https://knihy.nic.cz/#open_source) - Karl Fogel (PDF, EPUB, MOBI)
 * [Výkonnost open source aplikací](https://knihy.nic.cz/#vykonnost) - Tavish Armstrong (PDF, EPUB, MOBI)
 
@@ -130,7 +130,7 @@
 ### Python
 
 * [Ponořme se do Pythonu 3](https://knihy.nic.cz/media/filer_public/65/de/65de554f-506f-4e9f-80d4-a609e3c37213/ponorme_se_do_pythonu_3.pdf) - Mark Pilgrim (PDF)
-* [Učebnice jazyka Python](http://i.iinfo.cz/files/root/k/Ucebnice_jazyka_Python.pdf) (PDF)
+* [Učebnice jazyka Python](https://i.iinfo.cz/files/root/k/Ucebnice_jazyka_Python.pdf) (PDF)
 
 
 #### Django
@@ -145,13 +145,13 @@
 
 ### Ruby
 
-* [Ruby Tutoriál](http://i.iinfo.cz/files/root/k/Ruby_tutorial.pdf) (PDF)
+* [Ruby Tutoriál](https://i.iinfo.cz/files/root/k/Ruby_tutorial.pdf) (PDF)
 
 
 ### TeX
 
-* [První setkání s TeXem](http://www.root.cz/knihy/prvni-setkani-s-texem/) (PDF)
-* [TeXbook naruby](http://www.root.cz/knihy/texbook-naruby/) (PDF)
+* [První setkání s TeXem](https://www.root.cz/knihy/prvni-setkani-s-texem/) (PDF)
+* [TeXbook naruby](https://www.root.cz/knihy/texbook-naruby/) (PDF)
 
 
 ### Unity
@@ -161,9 +161,9 @@
 
 ### Webdesign
 
-* [Webová režie: základy koncepčního myšlení u webových projektů](http://www.root.cz/knihy/webova-rezie-zaklady-koncepcniho-mysleni-u-webovych-projektu/) (PDF)
+* [Webová režie: základy koncepčního myšlení u webových projektů](https://www.root.cz/knihy/webova-rezie-zaklady-koncepcniho-mysleni-u-webovych-projektu/) (PDF)
 
 
 ### XML
 
-* [XML pro každého](http://www.root.cz/knihy/xml-pro-kazdeho/) (PDF)
+* [XML pro každého](https://www.root.cz/knihy/xml-pro-kazdeho/) (PDF)
