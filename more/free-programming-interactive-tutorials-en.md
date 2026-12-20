@@ -70,7 +70,7 @@
 * [Bash Tutorial](https://www.w3schools.com/bash/) - W3Schools
 * [GameShell](https://github.com/phyver/GameShell) - Pierre Hyvernat, Rodolphe Lepigre
 * [Help messages will explain everything](https://explainshell.com) - explainshell
-* [Learn Shell Programming](http://www.learnshell.org) - learnshell
+* [Learn Shell Programming](https://www.learnshell.org) - learnshell
 
 
 ### C
@@ -94,7 +94,7 @@
 * [C# Tutorial](https://www.tutlane.com/tutorial/csharp) - tutlane
 * [C# Tutorial](https://www.w3schools.com/cs) - W3Schools
 * [Codeasy](https://codeasy.net/course/csharp_elementary) - codeasy
-* [Learn C#](http://www.learncs.org) - learnCS
+* [Learn C#](https://www.learncs.org) - learnCS
 * [Learn C#](https://www.codecademy.com/learn/learn-c-sharp) - Codecademy
 
 
@@ -113,7 +113,7 @@
 * [4Clojure - Koans](https://4clojure.oxal.org)
 * [Clojure Koans](http://clojurekoans.com) - Clojure Koans
 * [ClojureScript Koans](http://clojurescriptkoans.com)
-* [Try Clojure](http://www.tryclj.com)
+* [Try Clojure](https://www.tryclj.com)
 
 
 ### Cloud Computing
@@ -129,7 +129,7 @@
 ### CoffeeScript
 
 * [Coffeescript Style Guide](https://github.com/polarmobile/coffeescript-style-guide/blob/master/README.md)
-* [Smooth CoffeeScript, Interactive Edition](http://autotelicum.github.io/Smooth-CoffeeScript/interactive/interactive-coffeescript.html)
+* [Smooth CoffeeScript, Interactive Edition](https://autotelicum.github.io/Smooth-CoffeeScript/interactive/interactive-coffeescript.html)
 
 
 ### Dart
@@ -157,7 +157,7 @@
 
 ### Erlang
 
-* [Try Erlang](http://www.tryerlang.org)
+* [Try Erlang](https://www.tryerlang.org)
 
 
 ### Git
@@ -172,7 +172,7 @@
 * [Learn Git with Bitbucket Cloud](https://www.atlassian.com/git/tutorials/learn-git-with-bitbucket-cloud)
 * [Oh My Git!](https://ohmygit.org)
 * [Try Git](http://try.github.io)
-* [Visualizing Git Concepts with D3](http://onlywei.github.io/explain-git-with-d3) - Wei Wang
+* [Visualizing Git Concepts with D3](https://onlywei.github.io/explain-git-with-d3) - Wei Wang
 
 
 ### GLSL
@@ -198,7 +198,7 @@
 
 ### Haskell
 
-* [Try Haskell!](http://tryhaskell.org)
+* [Try Haskell!](https://tryhaskell.org)
 
 
 ### HTML and CSS
@@ -208,7 +208,7 @@
 * [CSS Tutorial](https://www.w3schools.com/css/) - W3Schools
 * [Flex Box Adventure](https://codingfantasy.com/games/flexboxadventure) - Nick Bull
 * [Flexbox Defense](http://flexboxdefense.com)
-* [Flexbox Froggy](http://flexboxfroggy.com)
+* [Flexbox Froggy](https://flexboxfroggy.com)
 * [Grid Attack](https://codingfantasy.com/games/css-grid-attack) - Nick Bull
 * [Grid Garden](https://cssgridgarden.com)
 * [HTML Tutorial](https://www.w3schools.com/html/) - W3Schools
@@ -238,11 +238,11 @@
 
 ### Java
 
-* [CodingBat code practice](http://codingbat.com/java)
+* [CodingBat code practice](https://codingbat.com/java)
 * [Java at Codecademy](https://www.codecademy.com/courses/learn-java)
 * [Java Tutorial](https://www.w3schools.com/java) - W3Schools
 * [Java Tutorial](https://www.scaler.com/topics/java/) - Scaler Topics
-* [Learn Java](http://www.learnjavaonline.org)
+* [Learn Java](https://www.learnjavaonline.org)
 * [Learneroo Java tutorial](https://www.learneroo.com/modules/11)
 
 
