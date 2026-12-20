@@ -127,33 +127,33 @@
 
 #### NoSQL
 
-* [Guida MongoDB](http://www.html.it/guide/guida-mongodb/?cref=system) (HTML)
-* [Guida OrientDB](http://www.html.it/guide/guida-orientdb/?cref=system) (HTML)
+* [Guida MongoDB](https://www.html.it/guide/guida-mongodb/?cref=system) (HTML)
+* [Guida OrientDB](https://www.html.it/guide/guida-orientdb/?cref=system) (HTML)
 * [Il piccolo libro di MongoDB](https://web.archive.org/web/20160629230644/http://nicolaiarocci.com/mongodb/il-piccolo-libro-di-mongodb.pdf) - Karl Seguin, `trl.:` N. Iarocci (PDF) *( :card_file_box: archived)*
-* [Redis: la guida](http://www.html.it/guide/redis-la-guida/?cref=system) (HTML)
+* [Redis: la guida](https://www.html.it/guide/redis-la-guida/?cref=system) (HTML)
 
 
 #### Relazionali
 
-* [Guida a MySQL](http://www.crescenziogallo.it/unifg/agraria/ISLA/SEI1/2016-2017/UD5/Guida%20MySql.pdf) - C. Gallo (PDF)
+* [Guida a MySQL](https://www.crescenziogallo.it/unifg/agraria/ISLA/SEI1/2016-2017/UD5/Guida%20MySql.pdf) - C. Gallo (PDF)
 
 
 #### SQL
 
-* [Guida linguaggio SQL](http://www.html.it/guide/guida-linguaggio-sql/?cref=system) (HTML)
+* [Guida linguaggio SQL](https://www.html.it/guide/guida-linguaggio-sql/?cref=system) (HTML)
 
 
 ### Golang
 
-* [Golang](http://www.vittal.it/wp-content/uploads/2019/01/golang.pdf) - V.Albertoni (PDF)
+* [Golang](https://www.vittal.it/wp-content/uploads/2019/01/golang.pdf) - V.Albertoni (PDF)
 * [The Little Go Book](https://github.com/francescomalatesta/the-little-go-book-ita) - Karl Seguin, `trl.:` Francesco Malatesta ([HTML](https://github.com/francescomalatesta/the-little-go-book-ita/blob/master/it/go.md))
 
 
 ### HTML and CSS
 
 * [Canoro sito](http://canoro.altervista.org/guide/html/GuidaHTML22.pdf) (PDF)
-* [Guida Completa sviluppo lato Client](http://www.aiutamici.com/PortalWeb/eBook/ebook/Alessandro_Stella-Programmare_per_il_web.pdf) (PDF)
-* [INFN di Milano](http://www.mi.infn.it/~calcolo/corso_base_html/pdf/corso_base_html.pdf) (PDF)
+* [Guida Completa sviluppo lato Client](https://www.aiutamici.com/PortalWeb/eBook/ebook/Alessandro_Stella-Programmare_per_il_web.pdf) (PDF)
+* [INFN di Milano](https://www.mi.infn.it/~calcolo/corso_base_html/pdf/corso_base_html.pdf) (PDF)
 
 
 ### Java
@@ -164,12 +164,12 @@
 * [Esercizi di Java Avanzato](http://wpage.unina.it/m.faella/Didattica/LpII/archivio.pdf) - M. Faella (PDF)
 * [Fondamenti di informatica - Java - Eserciziario](http://www.dei.unipd.it/~filira/fi/etc/eserciziario.pdf) (PDF)
 * [Guida a Java 8](http://twiki.di.uniroma1.it/pub/Metod_prog/RS_INFO/lezioni.html)
-* [Guida Java](http://www.html.it/guide/guida-java/?cref=development) (HTML)
+* [Guida Java](https://www.html.it/guide/guida-java/?cref=development) (HTML)
 * [Java 7](https://it.wikibooks.org/wiki/Java) - Wikibooks
 * [Java 9 e 10, la guida](https://www.html.it/guide/java-9-la-guida/) (HTML)
-* [Java Mattone dopo Mattone](http://www.istitutopalatucci.it/libri/scienze/Java%20-%20Mattone%20dopo%20mattone.pdf) - Massimiliano Tarquini (PDF)
+* [Java Mattone dopo Mattone](https://www.istitutopalatucci.it/libri/scienze/Java%20-%20Mattone%20dopo%20mattone.pdf) - Massimiliano Tarquini (PDF)
 * [Materiale extra online de "Il nuovo Java"](https://www.nuovojava.it/assets/download/nuovoJava-materiale_extra_online.pdf) - Claudio De Sio Cesari (PDF)
-* [Object Oriented && Java 5 (II Edizione)](http://www.claudiodesio.com/download/oo_&&_java_5.zip) - Claudio De Sio Cesari (ZIP)
+* [Object Oriented && Java 5 (II Edizione)](https://www.claudiodesio.com/download/oo_&&_java_5.zip) - Claudio De Sio Cesari (ZIP)
 
 
 ### JavaScript
