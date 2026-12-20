@@ -216,7 +216,7 @@
 * [Git - guia prático](https://rogerdudler.github.io/git-guide/index.pt_BR.html) - Roger Dudler (HTML)
 * [Git Magic](http://www-cs-students.stanford.edu/~blynn/gitmagic/intl/pt_br/) - Ben Lynn, `trl.:` Leonardo Siqueira Rodrigues (HTML, PDF)
 * [Minicurso - Controle de Versão usando o Git](https://github.com/ltiaunesp/Git-Minicurso) - LTIA UNESP, Marcelo Augusto Cordeiro
-* [Pro Git](http://git-scm.com/book/pt-br/) - Scott Chacon, Ben Straub, et al. (HTML, PDF, EPUB)
+* [Pro Git](https://git-scm.com/book/pt-br/) - Scott Chacon, Ben Straub, et al. (HTML, PDF, EPUB)
 
 
 ### GO
@@ -225,7 +225,7 @@
 * [Construindo Aplicações Web em Golang](https://astaxie.gitbooks.io/build-web-application-with-golang/content/pt-br/) - astaxie (CC BY-SA)
 * [Go - hands on](https://github.com/go-br/estudos) (CC BY-SA)
 * [Go Lang - A linguagem do Google](https://www.ime.usp.br/~gold/cursos/2015/MAC5742/reports/GoLang.pdf) - Suelen Goularte Carvalho (PDF)
-* [Go por Exemplo](http://goporexemplo.golangbr.org) - Mark McGranaghan, Jeremy Ashkenas, golangbr, Daniela Tamy Iwassa (HTML) (CC BY)
+* [Go por Exemplo](https://goporexemplo.golangbr.org) - Mark McGranaghan, Jeremy Ashkenas, golangbr, Daniela Tamy Iwassa (HTML) (CC BY)
 
 
 ### Haskell
@@ -238,8 +238,8 @@
 * [Apostila de HTML](https://www.telecom.uff.br/pet/petws/downloads/apostilas/HTML.pdf) - Robertha Pereira Pedroso (PDF)
 * [Curso SASS](https://github.com/amandavilela/curso-sass) - Amanda Vilela
 * [Desenvolvimento Web com HTML, CSS e JavaScript](https://www.caelum.com.br/apostila-html-css-javascript/) - Caelum
-* [Dive Into HTML5](http://diveintohtml5.com.br) - Mark Pilgrim
-* [Estruturando o HTML com CSS](http://pt-br.learnlayout.com)
+* [Dive Into HTML5](https://diveintohtml5.com.br) - Mark Pilgrim
+* [Estruturando o HTML com CSS](https://pt-br.learnlayout.com)
 
 
 ### Inteligência Artificial
@@ -270,7 +270,7 @@
 ### JavaScript
 
 * [Eloquente JavaScript](https://github.com/braziljs/eloquente-javascript)
-* [EXPERT JS Stack](http://stack.desenvolvedor.expert)
+* [EXPERT JS Stack](https://stack.desenvolvedor.expert)
 * [Guia JavaScript](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Guide)
 * [Guia Rápido de Desenvolvimento para Firefox OS](https://leanpub.com/guiarapidofirefoxos/read) (HTML)
 * [JS: A forma certa](http://jstherightway.org/pt-br/)
@@ -293,24 +293,24 @@
 
 #### Backbone.js
 
-* [Série Backbone.js (blog.fernandomantoan.com)](http://blog.fernandomantoan.com/serie-backbone-js-parte-1-introducao/)
+* [Série Backbone.js (blog.fernandomantoan.com)](https://blog.fernandomantoan.com/serie-backbone-js-parte-1-introducao/)
 
 
 #### Ember.js
 
-* [Conceitos basicos do Ember.js](http://fabriciotav.org/blog/2013/02/20/conceitos-basicos-do-emberjs.html)
-* [Handlebars Helpers com Ember.js](http://fabriciotav.org/blog/2013/02/20/handlebars-helpers-com-emberjs.html)
+* [Conceitos basicos do Ember.js](https://fabriciotav.org/blog/2013/02/20/conceitos-basicos-do-emberjs.html)
+* [Handlebars Helpers com Ember.js](https://fabriciotav.org/blog/2013/02/20/handlebars-helpers-com-emberjs.html)
 
 
 #### Express.js
 
-* [Primeiros passos com Express em Node.js](http://nodebr.com/primeiros-passos-com-express-em-node-js/)
+* [Primeiros passos com Express em Node.js](https://nodebr.com/primeiros-passos-com-express-em-node-js/)
 
 
 #### Grunt
 
 * [Grunt - Voce deveria estar usando](http://tableless.com.br/grunt-voce-deveria-estar-usando/)
-* [Grunt \| Automatizando tarefas](http://woliveiras.com.br/posts/grunt-automatizando-tarefas/)
+* [Grunt \| Automatizando tarefas](https://woliveiras.com.br/posts/grunt-automatizando-tarefas/)
 
 
 #### Gulp
