@@ -386,7 +386,7 @@
 
 * [Javaプログラミング学習支援システムのソフトウェアアーキテクチャと2種類の新問題形式の提案](https://ousar.lib.okayama-u.ac.jp/files/public/5/55952/20180614114854955908/K0005730_fulltext.pdf) - 石原信也 (PDF)
 * [Java基礎文法最速マスター](https://d.hatena.ne.jp/nattou_curry_2/20100130/1264821094) - id:nattou\_curry
-* [お気楽 Java プログラミング入門](http://www.nct9.ne.jp/m_hiroi/java) - 広井誠
+* [お気楽 Java プログラミング入門](https://www.nct9.ne.jp/m_hiroi/java) - 広井誠
 * [頑健なJavaプログラムの書き方](https://web.archive.org/web/20191208203727/http://seiza.dip.jp/link/files/writingrobustjavacode.pdf) - Scott W. Ambler, `trl:` 高橋徹 (PDF) *( :card_file_box: archived)*
 
 
@@ -401,7 +401,7 @@
 * [JavaScript 言語リファレンス](https://msdn.microsoft.com/ja-jp/library/d1et7k7c.aspx) - MSDN Library
 * [Mozilla Developer Network 日本語ドキュメント](https://developer.mozilla.org/ja/docs/Web/JavaScript) - MDN
 * [The little book of Buster.JS](https://the-little-book-of-busterjs.readthedocs.io/en/latest) - azu
-* [お気楽 JavaScript プログラミング超入門](http://www.nct9.ne.jp/m_hiroi/js/index.html) - 広井誠
+* [お気楽 JavaScript プログラミング超入門](https://www.nct9.ne.jp/m_hiroi/js/index.html) - 広井誠
 * [とほほのJavaScriptリファレンス](https://www.tohoho-web.com/js) - 杜甫々
 * [一撃必殺JavaScript日本語リファレンス](http://www.openspc2.org/JavaScript) - 古籏一浩
 * [現代の JavaScript チュートリアル](https://ja.javascript.info) - Ilya Kantor
@@ -454,7 +454,7 @@
 
 ### Julia
 
-* [Julia Language Programming](http://www.nct9.ne.jp/m_hiroi/julia/index.html) - 広井誠
+* [Julia Language Programming](https://www.nct9.ne.jp/m_hiroi/julia/index.html) - 広井誠
 * [実例で学ぶ Julia-0.4.1](https://www.dropbox.com/s/lk7y8lifjcr1vf2/JuliaBook-20151201.pdf) - Yuichi Motoyama (PDF)
 * [物理で使う数値計算入門：Julia言語による簡単数値計算](https://github.com/cometscome/Julianotes) - 永井佑紀
 
@@ -475,7 +475,7 @@
 
 ### Lisp
 
-* [Common Lisp 入門](http://www.nct9.ne.jp/m_hiroi/xyzzy_lisp.html#abclisp) - 広井誠
+* [Common Lisp 入門](https://www.nct9.ne.jp/m_hiroi/xyzzy_lisp.html#abclisp) - 広井誠
 * [Emacs Lisp基礎文法最速マスター](https://d.hatena.ne.jp/rubikitch/20100201/elispsyntax) - るびきち
 * [GNU Emacs Lispリファレンスマニュアル](https://web.archive.org/web/20220408160737/http://www.fan.gr.jp/~ring/doc/elisp_20/elisp.html) *( :card_file_box: archived)*
 * [LISP and PROLOG](https://web.archive.org/web/20060526095202/http://home.soka.ac.jp/~unemi/LispProlog) - 畝見達夫
@@ -487,7 +487,7 @@
 ### Lua
 
 * [Lua 5.2 リファレンスマニュアル](http://milkpot.sakura.ne.jp/lua/lua52_manual_ja.html) - Lua.org, PUC-Rio
-* [Lua Programming](http://www.nct9.ne.jp/m_hiroi/light/lua.html) - 広井誠
+* [Lua Programming](https://www.nct9.ne.jp/m_hiroi/light/lua.html) - 広井誠
 * [Luaプログラミング入門](https://densan-labs.net/tech/lua) - @nishio_dens
 
 
@@ -525,7 +525,7 @@
 ### OCaml
 
 * [Objective Caml 入門](https://web.archive.org/web/20161128072705/http://www.fos.kuis.kyoto-u.ac.jp:80/~t-sekiym/classes/isle4/mltext/ocaml.html) - 五十嵐淳
-* [お気楽 OCaml プログラミング入門](http://www.nct9.ne.jp/m_hiroi/func/ocaml.html) - 広井誠
+* [お気楽 OCaml プログラミング入門](https://www.nct9.ne.jp/m_hiroi/func/ocaml.html) - 広井誠
 
 
 ### Perl
@@ -535,7 +535,7 @@
 * [Perl でのデータベース操作](https://github.com/hatena/Hatena-Textbook/blob/master/database-programming-perl.md) - はてな教科書
 * [Perl のコアドキュメント](https://perldoc.jp/index/core) - 一般社団法人 Japan Perl Association (JPA)
 * [Perl 基礎文法最速マスター](https://tutorial.perlzemi.com/blog/20091226126425.html) - 木本裕紀
-* [お気楽 Perl プログラミング超入門](http://www.nct9.ne.jp/m_hiroi/linux/perl.html) - 広井誠
+* [お気楽 Perl プログラミング超入門](https://www.nct9.ne.jp/m_hiroi/linux/perl.html) - 広井誠
 
 
 ### PHP
@@ -555,12 +555,12 @@
 ### PowerShell
 
 * [PowerShell スクリプト](https://docs.microsoft.com/ja-jp/powershell/scripting/overview?view=powershell-6) - Microsoft Docs
-* [PowerShell基礎文法最速マスター](http://winscript.jp/powershell/202) - 牟田口大介
+* [PowerShell基礎文法最速マスター](https://winscript.jp/powershell/202) - 牟田口大介
 
 
 ### Processing
 
-* [Processing クイックリファレンス](http://www.musashinodenpa.com/p5) - 株式会社武蔵野電波
+* [Processing クイックリファレンス](https://www.musashinodenpa.com/p5) - 株式会社武蔵野電波
 * [Processing 学習ノート](https://www.d-improvement.jp/learning/processing) - @mathatelle
 * [Processing 入門講座](http://ap.kakoku.net/index.html) - maeda
 
