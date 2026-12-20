@@ -601,7 +601,7 @@
 
 ### MySQL
 
-* [21分钟MySQL入门教程](http://www.cnblogs.com/mr-wid/archive/2013/05/09/3068229.html)
+* [21分钟MySQL入门教程](https://www.cnblogs.com/mr-wid/archive/2013/05/09/3068229.html)
 * [MySQL索引背后的数据结构及算法原理](http://blog.codinglabs.org/articles/theory-of-mysql-index.html)
 
 
@@ -620,18 +620,18 @@
 
 * [Master Perl Today](https://github.com/fayland/chinese-perl-book)
 * [Perl 5 教程](https://web.archive.org/web/20150326073235/http://net.pku.edu.cn/~yhf/tutorial/perl/perl.html)
-* [Perl 教程](http://www.yiibai.com/perl)
+* [Perl 教程](https://www.yiibai.com/perl)
 
 
 ### PHP
 
 * [CodeIgniter 使用手冊](https://web.archive.org/web/20210624143822/https://codeigniter.org.tw/userguide3/) *( :card_file_box: archived)*
-* [Composer中文文档](http://docs.phpcomposer.com)
+* [Composer中文文档](https://docs.phpcomposer.com)
 * [Phalcon7中文文档](https://web.archive.org/web/20220330065727/myleftstudio.com/) *( :card_file_box: archived)*
-* [PHP 之道](http://wulijun.github.io/php-the-right-way/)
+* [PHP 之道](https://wulijun.github.io/php-the-right-way/)
 * [PHP标准规范中文版](https://psr.phphub.org)
-* [PHP中文手册](http://php.net/manual/zh/)
-* [Yii2中文文档](http://www.yiichina.com/doc/guide/2.0)
+* [PHP中文手册](https://php.net/manual/zh/)
+* [Yii2中文文档](https://www.yiichina.com/doc/guide/2.0)
 
 
 #### Laravel
@@ -685,9 +685,9 @@
 #### Django
 
 * [Django 1.11.6 中文文档](https://www.yiyibooks.cn/xx/Django_1.11.6/index.html)
-* [Django 2.2.1 中文文档](http://www.osgeo.cn/django/) (Online) *(这个很新，也很全)*
+* [Django 2.2.1 中文文档](https://www.osgeo.cn/django/) (Online) *(这个很新，也很全)*
 * [Django 搭建个人博客教程 (2.1)](https://www.dusaiphoto.com/article/detail/2) - 杜赛 (HTML)
-* [Django book 2.0](http://djangobook.py3k.cn/2.0/)
+* [Django book 2.0](https://djangobook.py3k.cn/2.0/)
 * [Django Girls 教程 (1.11)](https://tutorial.djangogirls.org/zh/) (HTML)
 
 
