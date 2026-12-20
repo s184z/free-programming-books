@@ -519,7 +519,7 @@
 
 #### D3.js
 
-* [楚狂人的D3教程](http://www.cnblogs.com/winleisure/tag/D3.js/)
+* [楚狂人的D3教程](https://www.cnblogs.com/winleisure/tag/D3.js/)
 * [官方API文档](https://github.com/mbostock/d3/wiki/API--%E4%B8%AD%E6%96%87%E6%89%8B%E5%86%8C)
 * [Learning D3.JS](http://d3.decembercafe.org) - 十二月咖啡馆
 
@@ -532,27 +532,27 @@
 
 #### ExtJS
 
-* [Ext4.1.0 中文文档](http://extjs-doc-cn.github.io/ext4api/)
+* [Ext4.1.0 中文文档](https://extjs-doc-cn.github.io/ext4api/)
 
 
 #### jQuery
 
 * [简单易懂的JQuery魔法](https://web.archive.org/web/20201127045453/http://www.nowamagic.net/librarys/books/contents/jquery) *( :card_file_box: archived)*
-* [How to write jQuery plugin](http://i5ting.github.io/How-to-write-jQuery-plugin/build/jquery.plugin.html)
+* [How to write jQuery plugin](https://i5ting.github.io/How-to-write-jQuery-plugin/build/jquery.plugin.html)
 
 
 #### Node.js
 
-* [七天学会NodeJS](http://nqdeng.github.io/7-days-nodejs/) - 阿里团队
+* [七天学会NodeJS](https://nqdeng.github.io/7-days-nodejs/) - 阿里团队
 * [使用 Express + MongoDB 搭建多人博客](https://github.com/nswbmw/N-blog)
 * [express.js 中文文档](http://expressjs.jser.us)
 * [Express框架](http://javascript.ruanyifeng.com/nodejs/express.html)
 * [koa 中文文档](https://github.com/guo-yu/koa-guide)
 * [Learn You The Node.js For Much Win! (中文版)](https://www.npmjs.com/package/learnyounode-zh-cn)
-* [Node debug 三法三例](http://i5ting.github.io/node-debug-tutorial/)
+* [Node debug 三法三例](https://i5ting.github.io/node-debug-tutorial/)
 * [Node.js 包教不包会](https://github.com/alsotang/node-lessons)
 * [Node.js Fullstack《從零到一的進撃》](https://github.com/jollen/nodejs-fullstack-lessons)
-* [Node入门](http://www.nodebeginner.org/index-zh-cn.html)
+* [Node入门](https://www.nodebeginner.org/index-zh-cn.html)
 * [Nodejs Wiki Book](https://github.com/nodejs-tw/nodejs-wiki-book) (繁体中文)
 * [nodejs中文文档](https://www.gitbook.com/book/0532/nodejs/details)
 * [The NodeJS 中文文档](https://www.gitbook.com/book/0532/nodejs/details) - 社区翻译
@@ -579,13 +579,13 @@
 ### LaTeX
 
 * [大家來學 LaTeX](https://github.com/49951331/graduate-project-102pj/blob/master/docs/latex123.pdf) (PDF)
-* [一份不太简短的 LaTeX2ε 介绍](http://ctan.org/pkg/lshort-zh-cn)
+* [一份不太简短的 LaTeX2ε 介绍](https://ctan.org/pkg/lshort-zh-cn)
 
 
 ### Lisp
 
 * [ANSI Common Lisp 中文翻译版](http://acl.readthedocs.org/en/latest/)
-* [Common Lisp 高级编程技术](http://www.ituring.com.cn/minibook/862) (《On Lisp》中文版)
+* [Common Lisp 高级编程技术](https://www.ituring.com.cn/minibook/862) (《On Lisp》中文版)
 
 
 ### Lua
@@ -595,7 +595,7 @@
 
 ### Markdown
 
-* [献给写作者的 Markdown 新手指南](http://www.jianshu.com/p/q81RER)
+* [献给写作者的 Markdown 新手指南](https://www.jianshu.com/p/q81RER)
 * [Markdown 語法說明](https://markdown.tw)
 
 
